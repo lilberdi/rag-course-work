@@ -1,0 +1,12 @@
+# В контекст сборки попадает только то, что нужно образам (и никогда .env).
+*
+!requirements.txt
+!requirements-web.txt
+!src
+!server
+!eval
+!web
+!docker
+web/node_modules
+web/dist
+**/__pycache__
