@@ -1,0 +1,1293 @@
+{
+  "retrieval": {
+    "A: naive": [
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 1,
+        "latency": 0.11124875000678003,
+        "context_chars": 4175,
+        "chunk_ids": [
+          "tutorial__path-params.md#4",
+          "tutorial__bigger-applications.md#9",
+          "tutorial__bigger-applications.md#3",
+          "async.md#23",
+          "tutorial__bigger-applications.md#10"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 2,
+        "latency": 0.027504750061780214,
+        "context_chars": 4864,
+        "chunk_ids": [
+          "tutorial__path-params.md#11",
+          "tutorial__path-params.md#10",
+          "tutorial__path-params.md#12",
+          "tutorial__bigger-applications.md#0",
+          "tutorial__path-params.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "evidence_recall": 1.0,
+        "id": 3,
+        "latency": 0.027245334116742015,
+        "context_chars": 4533,
+        "chunk_ids": [
+          "tutorial__query-params-str-validations.md#13",
+          "tutorial__query-params.md#2",
+          "tutorial__query-params.md#4",
+          "tutorial__query-params.md#3",
+          "tutorial__query-params.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 4,
+        "latency": 0.02706149988807738,
+        "context_chars": 5137,
+        "chunk_ids": [
+          "tutorial__query-params-str-validations.md#19",
+          "tutorial__query-params-str-validations.md#18",
+          "tutorial__query-params.md#0",
+          "tutorial__query-params-str-validations.md#6",
+          "tutorial__query-params-str-validations.md#13"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 5,
+        "latency": 0.02710466692224145,
+        "context_chars": 4851,
+        "chunk_ids": [
+          "tutorial__response-model.md#4",
+          "tutorial__response-model.md#0",
+          "tutorial__response-model.md#1",
+          "tutorial__response-model.md#10",
+          "tutorial__response-model.md#16"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 6,
+        "latency": 0.027265124954283237,
+        "context_chars": 4674,
+        "chunk_ids": [
+          "tutorial__handling-errors.md#2",
+          "tutorial__first-steps.md#9",
+          "tutorial__dependencies__dependencies-with-yield.md#11",
+          "async.md#23",
+          "tutorial__handling-errors.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 7,
+        "latency": 0.026663208147510886,
+        "context_chars": 4751,
+        "chunk_ids": [
+          "tutorial__handling-errors.md#7",
+          "tutorial__handling-errors.md#8",
+          "tutorial__handling-errors.md#5",
+          "tutorial__dependencies__dependencies-with-yield.md#7",
+          "tutorial__handling-errors.md#4"
+        ]
+      },
+      {
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "evidence_recall": 0.0,
+        "id": 8,
+        "latency": 0.02613458293490112,
+        "context_chars": 4806,
+        "chunk_ids": [
+          "tutorial__dependencies__dependencies-with-yield.md#3",
+          "tutorial__dependencies__dependencies-with-yield.md#2",
+          "tutorial__dependencies__dependencies-with-yield.md#1",
+          "tutorial__dependencies__dependencies-with-yield.md#4",
+          "tutorial__dependencies__dependencies-with-yield.md#15"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 9,
+        "latency": 0.026439791079610586,
+        "context_chars": 4305,
+        "chunk_ids": [
+          "tutorial__dependencies__dependencies-with-yield.md#9",
+          "tutorial__dependencies__dependencies-with-yield.md#5",
+          "tutorial__dependencies__dependencies-with-yield.md#2",
+          "tutorial__dependencies__dependencies-with-yield.md#0",
+          "tutorial__dependencies__dependencies-with-yield.md#15"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 10,
+        "latency": 0.02657020790502429,
+        "context_chars": 4836,
+        "chunk_ids": [
+          "tutorial__security__oauth2-jwt.md#0",
+          "tutorial__security__oauth2-jwt.md#28",
+          "tutorial__security__oauth2-jwt.md#29",
+          "tutorial__security__oauth2-jwt.md#1",
+          "tutorial__security__oauth2-jwt.md#11"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.7737056144690833,
+        "evidence_recall": 1.0,
+        "id": 11,
+        "latency": 0.06880345894023776,
+        "context_chars": 4978,
+        "chunk_ids": [
+          "tutorial__security__oauth2-jwt.md#30",
+          "tutorial__security__oauth2-jwt.md#3",
+          "tutorial__security__oauth2-jwt.md#0",
+          "tutorial__security__oauth2-jwt.md#29",
+          "tutorial__security__oauth2-jwt.md#2"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 12,
+        "latency": 0.028284583939239383,
+        "context_chars": 4443,
+        "chunk_ids": [
+          "tutorial__middleware.md#4",
+          "tutorial__middleware.md#0",
+          "tutorial__middleware.md#1",
+          "tutorial__middleware.md#3",
+          "tutorial__cors.md#6"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "evidence_recall": 1.0,
+        "id": 13,
+        "latency": 0.026359334122389555,
+        "context_chars": 4948,
+        "chunk_ids": [
+          "tutorial__cors.md#4",
+          "tutorial__cors.md#5",
+          "tutorial__cors.md#2",
+          "tutorial__cors.md#0",
+          "tutorial__cors.md#1"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 14,
+        "latency": 0.027223958168178797,
+        "context_chars": 3942,
+        "chunk_ids": [
+          "tutorial__cors.md#5",
+          "tutorial__cors.md#3",
+          "tutorial__cors.md#6",
+          "tutorial__cors.md#0",
+          "tutorial__cors.md#2"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 15,
+        "latency": 0.026690332917496562,
+        "context_chars": 4938,
+        "chunk_ids": [
+          "tutorial__sql-databases.md#4",
+          "tutorial__handling-errors.md#8",
+          "tutorial__handling-errors.md#10",
+          "tutorial__path-params.md#2",
+          "tutorial__testing.md#5"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 16,
+        "latency": 0.026221541920676827,
+        "context_chars": 4328,
+        "chunk_ids": [
+          "tutorial__background-tasks.md#6",
+          "tutorial__background-tasks.md#7",
+          "tutorial__background-tasks.md#0",
+          "tutorial__background-tasks.md#4",
+          "tutorial__background-tasks.md#2"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "evidence_recall": 1.0,
+        "id": 17,
+        "latency": 0.02714370796456933,
+        "context_chars": 4763,
+        "chunk_ids": [
+          "tutorial__dependencies.md#8",
+          "async.md#19",
+          "tutorial__testing.md#1",
+          "async.md#0",
+          "advanced__events.md#4"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 18,
+        "latency": 0.02563483314588666,
+        "context_chars": 4430,
+        "chunk_ids": [
+          "async.md#23",
+          "tutorial__dependencies.md#8",
+          "async.md#0",
+          "async.md#25",
+          "tutorial__first-steps.md#11"
+        ]
+      },
+      {
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "evidence_recall": 0.0,
+        "id": 19,
+        "latency": 0.027221832890063524,
+        "context_chars": 4926,
+        "chunk_ids": [
+          "deployment__docker.md#7",
+          "deployment__docker.md#14",
+          "deployment__docker.md#17",
+          "deployment__docker.md#12",
+          "tutorial__bigger-applications.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "evidence_recall": 1.0,
+        "id": 20,
+        "latency": 0.027482583187520504,
+        "context_chars": 4831,
+        "chunk_ids": [
+          "deployment__docker.md#28",
+          "deployment__docker.md#20",
+          "deployment__docker.md#23",
+          "deployment__docker.md#22",
+          "deployment__docker.md#27"
+        ]
+      }
+    ],
+    "+ structural": [
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 1,
+        "latency": 0.028361666947603226,
+        "context_chars": 3224,
+        "chunk_ids": [
+          "tutorial__path-params.md#7",
+          "tutorial__bigger-applications.md#4",
+          "tutorial__path-params.md#8",
+          "tutorial__bigger-applications.md#10",
+          "tutorial__first-steps.md#18"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 2,
+        "latency": 0.026759708067402244,
+        "context_chars": 3195,
+        "chunk_ids": [
+          "tutorial__path-params.md#19",
+          "tutorial__path-params.md#17",
+          "tutorial__path-params.md#18",
+          "tutorial__path-params.md#0",
+          "tutorial__bigger-applications.md#10"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 3,
+        "latency": 0.02681091707199812,
+        "context_chars": 4578,
+        "chunk_ids": [
+          "tutorial__query-params.md#4",
+          "tutorial__query-params-str-validations.md#16",
+          "tutorial__query-params.md#5",
+          "tutorial__query-params-str-validations.md#7",
+          "tutorial__query-params.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 4,
+        "latency": 0.02939800010062754,
+        "context_chars": 4967,
+        "chunk_ids": [
+          "tutorial__query-params-str-validations.md#24",
+          "tutorial__query-params-str-validations.md#15",
+          "tutorial__query-params-str-validations.md#6",
+          "tutorial__query-params.md#0",
+          "tutorial__query-params.md#7"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 5,
+        "latency": 0.03524866607040167,
+        "context_chars": 4304,
+        "chunk_ids": [
+          "tutorial__response-model.md#5",
+          "tutorial__response-model.md#4",
+          "tutorial__response-model.md#12",
+          "tutorial__response-model.md#0",
+          "tutorial__response-model.md#18"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 6,
+        "latency": 0.028321332996711135,
+        "context_chars": 4128,
+        "chunk_ids": [
+          "tutorial__handling-errors.md#3",
+          "tutorial__first-steps.md#19",
+          "tutorial__dependencies__dependencies-with-yield.md#14",
+          "async.md#30",
+          "tutorial__first-steps.md#22"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 7,
+        "latency": 0.02935283281840384,
+        "context_chars": 4161,
+        "chunk_ids": [
+          "tutorial__handling-errors.md#11",
+          "tutorial__handling-errors.md#21",
+          "tutorial__handling-errors.md#10",
+          "tutorial__handling-errors.md#12",
+          "tutorial__handling-errors.md#15"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 8,
+        "latency": 0.029653041157871485,
+        "context_chars": 4378,
+        "chunk_ids": [
+          "tutorial__dependencies__dependencies-with-yield.md#15",
+          "tutorial__dependencies__dependencies-with-yield.md#6",
+          "tutorial__dependencies__dependencies-with-yield.md#16",
+          "tutorial__dependencies__dependencies-with-yield.md#2",
+          "tutorial__dependencies__dependencies-with-yield.md#4"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "evidence_recall": 1.0,
+        "id": 9,
+        "latency": 0.03059887490235269,
+        "context_chars": 4470,
+        "chunk_ids": [
+          "tutorial__dependencies__dependencies-with-yield.md#6",
+          "tutorial__dependencies__dependencies-with-yield.md#10",
+          "tutorial__dependencies__dependencies-with-yield.md#8",
+          "tutorial__dependencies__dependencies-with-yield.md#14",
+          "tutorial__dependencies__dependencies-with-yield.md#2"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 10,
+        "latency": 0.03001237497664988,
+        "context_chars": 3283,
+        "chunk_ids": [
+          "tutorial__security__oauth2-jwt.md#1",
+          "tutorial__security__oauth2-jwt.md#2",
+          "tutorial__security__oauth2-jwt.md#0",
+          "tutorial__security__oauth2-jwt.md#37",
+          "tutorial__security__oauth2-jwt.md#36"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 11,
+        "latency": 0.030461082933470607,
+        "context_chars": 4353,
+        "chunk_ids": [
+          "tutorial__security__oauth2-jwt.md#6",
+          "tutorial__security__oauth2-jwt.md#39",
+          "tutorial__security__oauth2-jwt.md#7",
+          "tutorial__security__oauth2-jwt.md#0",
+          "tutorial__security__oauth2-jwt.md#15"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 12,
+        "latency": 0.029656583908945322,
+        "context_chars": 4109,
+        "chunk_ids": [
+          "tutorial__middleware.md#4",
+          "tutorial__middleware.md#0",
+          "tutorial__middleware.md#1",
+          "tutorial__middleware.md#3",
+          "tutorial__cors.md#9"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "evidence_recall": 1.0,
+        "id": 13,
+        "latency": 0.02997445804066956,
+        "context_chars": 3609,
+        "chunk_ids": [
+          "tutorial__cors.md#6",
+          "tutorial__cors.md#7",
+          "tutorial__cors.md#3",
+          "tutorial__cors.md#4",
+          "tutorial__cors.md#5"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 14,
+        "latency": 0.03038154193200171,
+        "context_chars": 2807,
+        "chunk_ids": [
+          "tutorial__cors.md#7",
+          "tutorial__cors.md#8",
+          "tutorial__cors.md#5",
+          "tutorial__cors.md#4",
+          "tutorial__cors.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 15,
+        "latency": 0.03011533315293491,
+        "context_chars": 4541,
+        "chunk_ids": [
+          "tutorial__sql-databases.md#6",
+          "tutorial__handling-errors.md#12",
+          "tutorial__handling-errors.md#15",
+          "tutorial__handling-errors.md#21",
+          "tutorial__query-params.md#5"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 16,
+        "latency": 0.02756954194046557,
+        "context_chars": 3143,
+        "chunk_ids": [
+          "tutorial__background-tasks.md#8",
+          "tutorial__background-tasks.md#7",
+          "tutorial__background-tasks.md#0",
+          "tutorial__background-tasks.md#4",
+          "tutorial__background-tasks.md#9"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "evidence_recall": 1.0,
+        "id": 17,
+        "latency": 0.02828554203733802,
+        "context_chars": 4124,
+        "chunk_ids": [
+          "tutorial__testing.md#2",
+          "tutorial__testing.md#1",
+          "tutorial__dependencies.md#10",
+          "async.md#30",
+          "async.md#33"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 18,
+        "latency": 0.02742970804683864,
+        "context_chars": 3988,
+        "chunk_ids": [
+          "async.md#30",
+          "async.md#2",
+          "tutorial__dependencies.md#10",
+          "tutorial__first-steps.md#22",
+          "async.md#33"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.2,
+        "ndcg": 0.38685280723454163,
+        "evidence_recall": 1.0,
+        "id": 19,
+        "latency": 0.027837083209306,
+        "context_chars": 4210,
+        "chunk_ids": [
+          "deployment__docker.md#24",
+          "deployment__docker.md#17",
+          "deployment__docker.md#16",
+          "deployment__docker.md#14",
+          "deployment__docker.md#10"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "evidence_recall": 1.0,
+        "id": 20,
+        "latency": 0.027218042174354196,
+        "context_chars": 4642,
+        "chunk_ids": [
+          "deployment__docker.md#28",
+          "deployment__docker.md#32",
+          "deployment__docker.md#33",
+          "deployment__docker.md#30",
+          "deployment__docker.md#36"
+        ]
+      }
+    ],
+    "+ hybrid": [
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 1,
+        "latency": 0.02805683296173811,
+        "context_chars": 3873,
+        "chunk_ids": [
+          "tutorial__path-params.md#7",
+          "tutorial__path-params.md#8",
+          "tutorial__bigger-applications.md#6",
+          "tutorial__query-params.md#6",
+          "tutorial__bigger-applications.md#8"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 2,
+        "latency": 0.0269317498896271,
+        "context_chars": 2870,
+        "chunk_ids": [
+          "tutorial__path-params.md#19",
+          "tutorial__path-params.md#17",
+          "tutorial__path-params.md#18",
+          "tutorial__bigger-applications.md#10",
+          "tutorial__path-params.md#9"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 3,
+        "latency": 0.02723958413116634,
+        "context_chars": 4545,
+        "chunk_ids": [
+          "tutorial__query-params.md#4",
+          "tutorial__query-params-str-validations.md#16",
+          "tutorial__query-params.md#5",
+          "tutorial__query-params-str-validations.md#17",
+          "tutorial__query-params-str-validations.md#7"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 4,
+        "latency": 0.02740941708907485,
+        "context_chars": 4863,
+        "chunk_ids": [
+          "tutorial__query-params-str-validations.md#24",
+          "tutorial__query-params-str-validations.md#7",
+          "tutorial__query-params-str-validations.md#23",
+          "tutorial__query-params.md#7",
+          "tutorial__query-params-str-validations.md#6"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 5,
+        "latency": 0.02673166710883379,
+        "context_chars": 4532,
+        "chunk_ids": [
+          "tutorial__response-model.md#5",
+          "tutorial__response-model.md#18",
+          "tutorial__response-model.md#4",
+          "tutorial__response-model.md#20",
+          "tutorial__response-model.md#21"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 6,
+        "latency": 0.0268864999525249,
+        "context_chars": 4070,
+        "chunk_ids": [
+          "tutorial__handling-errors.md#3",
+          "tutorial__dependencies__dependencies-with-yield.md#6",
+          "tutorial__first-steps.md#22",
+          "tutorial__dependencies__dependencies-with-yield.md#14",
+          "async.md#33"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 7,
+        "latency": 0.028048083884641528,
+        "context_chars": 3384,
+        "chunk_ids": [
+          "tutorial__handling-errors.md#11",
+          "tutorial__handling-errors.md#10",
+          "tutorial__handling-errors.md#21",
+          "tutorial__handling-errors.md#20",
+          "tutorial__handling-errors.md#12"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 8,
+        "latency": 0.027889874996617436,
+        "context_chars": 4290,
+        "chunk_ids": [
+          "tutorial__dependencies__dependencies-with-yield.md#15",
+          "tutorial__dependencies__dependencies-with-yield.md#16",
+          "tutorial__dependencies__dependencies-with-yield.md#14",
+          "tutorial__dependencies__dependencies-with-yield.md#4",
+          "tutorial__dependencies__dependencies-with-yield.md#2"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "evidence_recall": 1.0,
+        "id": 9,
+        "latency": 0.027726707980036736,
+        "context_chars": 4470,
+        "chunk_ids": [
+          "tutorial__dependencies__dependencies-with-yield.md#6",
+          "tutorial__dependencies__dependencies-with-yield.md#10",
+          "tutorial__dependencies__dependencies-with-yield.md#8",
+          "tutorial__dependencies__dependencies-with-yield.md#2",
+          "tutorial__dependencies__dependencies-with-yield.md#14"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 10,
+        "latency": 0.027528666891157627,
+        "context_chars": 4530,
+        "chunk_ids": [
+          "tutorial__security__oauth2-jwt.md#1",
+          "tutorial__security__oauth2-jwt.md#37",
+          "tutorial__security__oauth2-jwt.md#36",
+          "tutorial__security__oauth2-jwt.md#35",
+          "tutorial__security__oauth2-jwt.md#14"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.7737056144690833,
+        "evidence_recall": 1.0,
+        "id": 11,
+        "latency": 0.026552957948297262,
+        "context_chars": 3871,
+        "chunk_ids": [
+          "tutorial__security__oauth2-jwt.md#7",
+          "tutorial__security__oauth2-jwt.md#6",
+          "tutorial__security__oauth2-jwt.md#0",
+          "tutorial__security__oauth2-jwt.md#8",
+          "tutorial__security__oauth2-jwt.md#3"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 12,
+        "latency": 0.027265415992587805,
+        "context_chars": 3647,
+        "chunk_ids": [
+          "tutorial__middleware.md#4",
+          "tutorial__cors.md#10",
+          "advanced__events.md#1",
+          "tutorial__middleware.md#1",
+          "tutorial__middleware.md#5"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "evidence_recall": 1.0,
+        "id": 13,
+        "latency": 0.028151750098913908,
+        "context_chars": 3609,
+        "chunk_ids": [
+          "tutorial__cors.md#6",
+          "tutorial__cors.md#7",
+          "tutorial__cors.md#3",
+          "tutorial__cors.md#4",
+          "tutorial__cors.md#5"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 14,
+        "latency": 0.028770791832357645,
+        "context_chars": 2737,
+        "chunk_ids": [
+          "tutorial__cors.md#7",
+          "tutorial__cors.md#5",
+          "tutorial__cors.md#8",
+          "tutorial__cors.md#4",
+          "tutorial__cors.md#9"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 15,
+        "latency": 0.02870575012639165,
+        "context_chars": 5180,
+        "chunk_ids": [
+          "tutorial__sql-databases.md#6",
+          "tutorial__sql-databases.md#0",
+          "tutorial__query-params.md#0",
+          "tutorial__handling-errors.md#12",
+          "tutorial__handling-errors.md#15"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 16,
+        "latency": 0.02629399998113513,
+        "context_chars": 4077,
+        "chunk_ids": [
+          "tutorial__background-tasks.md#8",
+          "tutorial__background-tasks.md#7",
+          "tutorial__background-tasks.md#4",
+          "tutorial__background-tasks.md#1",
+          "tutorial__background-tasks.md#3"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 17,
+        "latency": 0.02855016617104411,
+        "context_chars": 4209,
+        "chunk_ids": [
+          "tutorial__testing.md#1",
+          "tutorial__testing.md#2",
+          "async.md#33",
+          "async.md#23",
+          "async.md#30"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 18,
+        "latency": 0.027730791131034493,
+        "context_chars": 4266,
+        "chunk_ids": [
+          "async.md#30",
+          "tutorial__first-steps.md#22",
+          "tutorial__dependencies.md#10",
+          "async.md#33",
+          "tutorial__path-params.md#7"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.25,
+        "ndcg": 0.43067655807339306,
+        "evidence_recall": 1.0,
+        "id": 19,
+        "latency": 0.029139416990801692,
+        "context_chars": 4773,
+        "chunk_ids": [
+          "deployment__docker.md#24",
+          "deployment__docker.md#16",
+          "deployment__docker.md#17",
+          "deployment__docker.md#10",
+          "deployment__docker.md#8"
+        ]
+      },
+      {
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "evidence_recall": 0.0,
+        "id": 20,
+        "latency": 0.02823754190467298,
+        "context_chars": 4963,
+        "chunk_ids": [
+          "deployment__docker.md#28",
+          "deployment__docker.md#30",
+          "deployment__docker.md#36",
+          "deployment__docker.md#33",
+          "deployment__docker.md#41"
+        ]
+      }
+    ],
+    "B: + reranker": [
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 1,
+        "latency": 0.6830584579147398,
+        "context_chars": 4465,
+        "chunk_ids": [
+          "tutorial__path-params.md#7",
+          "tutorial__query-params.md#6",
+          "tutorial__dependencies.md#15",
+          "tutorial__bigger-applications.md#6",
+          "async.md#30"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 2,
+        "latency": 0.6085425829514861,
+        "context_chars": 3005,
+        "chunk_ids": [
+          "tutorial__path-params.md#19",
+          "tutorial__path-params.md#17",
+          "tutorial__path-params.md#11",
+          "tutorial__path-params.md#0",
+          "tutorial__path-params.md#18"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 3,
+        "latency": 0.6226090418640524,
+        "context_chars": 3844,
+        "chunk_ids": [
+          "tutorial__query-params.md#4",
+          "tutorial__query-params.md#5",
+          "tutorial__query-params.md#6",
+          "tutorial__query-params-str-validations.md#25",
+          "tutorial__query-params.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 4,
+        "latency": 0.7784333748277277,
+        "context_chars": 3840,
+        "chunk_ids": [
+          "tutorial__query-params-str-validations.md#24",
+          "tutorial__query-params-str-validations.md#7",
+          "tutorial__query-params-str-validations.md#5",
+          "tutorial__query-params-str-validations.md#18",
+          "tutorial__testing.md#11"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 5,
+        "latency": 0.6512355001177639,
+        "context_chars": 4458,
+        "chunk_ids": [
+          "tutorial__response-model.md#5",
+          "tutorial__response-model.md#0",
+          "tutorial__response-model.md#4",
+          "tutorial__response-model.md#3",
+          "tutorial__response-model.md#24"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 6,
+        "latency": 0.61900629196316,
+        "context_chars": 4571,
+        "chunk_ids": [
+          "tutorial__handling-errors.md#3",
+          "tutorial__dependencies__dependencies-with-yield.md#14",
+          "tutorial__dependencies__dependencies-with-yield.md#6",
+          "tutorial__dependencies__dependencies-with-yield.md#10",
+          "tutorial__handling-errors.md#8"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 7,
+        "latency": 0.5603455000091344,
+        "context_chars": 4107,
+        "chunk_ids": [
+          "tutorial__handling-errors.md#11",
+          "tutorial__handling-errors.md#10",
+          "tutorial__handling-errors.md#21",
+          "tutorial__handling-errors.md#17",
+          "tutorial__handling-errors.md#12"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 8,
+        "latency": 0.589390124892816,
+        "context_chars": 4276,
+        "chunk_ids": [
+          "tutorial__dependencies__dependencies-with-yield.md#15",
+          "tutorial__dependencies__dependencies-with-yield.md#16",
+          "tutorial__middleware.md#0",
+          "tutorial__dependencies__dependencies-with-yield.md#14",
+          "tutorial__dependencies__dependencies-with-yield.md#18"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 9,
+        "latency": 0.5984542078804225,
+        "context_chars": 4749,
+        "chunk_ids": [
+          "tutorial__dependencies__dependencies-with-yield.md#10",
+          "tutorial__dependencies__dependencies-with-yield.md#8",
+          "tutorial__dependencies__dependencies-with-yield.md#6",
+          "tutorial__dependencies__dependencies-with-yield.md#14",
+          "tutorial__dependencies__dependencies-with-yield.md#7"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 10,
+        "latency": 0.649268832989037,
+        "context_chars": 3488,
+        "chunk_ids": [
+          "tutorial__security__oauth2-jwt.md#1",
+          "tutorial__security__oauth2-jwt.md#4",
+          "tutorial__security__oauth2-jwt.md#0",
+          "tutorial__security__oauth2-jwt.md#3",
+          "tutorial__security__oauth2-jwt.md#37"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 11,
+        "latency": 0.6610577499959618,
+        "context_chars": 5013,
+        "chunk_ids": [
+          "tutorial__security__oauth2-jwt.md#6",
+          "tutorial__security__oauth2-jwt.md#7",
+          "tutorial__security__oauth2-jwt.md#39",
+          "tutorial__security__oauth2-jwt.md#9",
+          "tutorial__security__oauth2-jwt.md#16"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 12,
+        "latency": 0.5280534999910742,
+        "context_chars": 2941,
+        "chunk_ids": [
+          "tutorial__middleware.md#4",
+          "tutorial__cors.md#8",
+          "tutorial__middleware.md#0",
+          "tutorial__cors.md#10",
+          "tutorial__cors.md#9"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 13,
+        "latency": 0.6119484999217093,
+        "context_chars": 3609,
+        "chunk_ids": [
+          "tutorial__cors.md#7",
+          "tutorial__cors.md#6",
+          "tutorial__cors.md#4",
+          "tutorial__cors.md#3",
+          "tutorial__cors.md#5"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 14,
+        "latency": 0.6339341658167541,
+        "context_chars": 3546,
+        "chunk_ids": [
+          "tutorial__cors.md#7",
+          "tutorial__cors.md#8",
+          "tutorial__cors.md#5",
+          "tutorial__cors.md#4",
+          "tutorial__cors.md#6"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 15,
+        "latency": 0.7590577499940991,
+        "context_chars": 3800,
+        "chunk_ids": [
+          "tutorial__sql-databases.md#6",
+          "tutorial__query-params.md#5",
+          "tutorial__query-params-str-validations.md#25",
+          "tutorial__query-params-str-validations.md#0",
+          "tutorial__sql-databases.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 16,
+        "latency": 0.5022552078589797,
+        "context_chars": 3509,
+        "chunk_ids": [
+          "tutorial__background-tasks.md#8",
+          "tutorial__background-tasks.md#7",
+          "tutorial__background-tasks.md#1",
+          "tutorial__background-tasks.md#0",
+          "tutorial__background-tasks.md#9"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 17,
+        "latency": 0.8310194578953087,
+        "context_chars": 4027,
+        "chunk_ids": [
+          "tutorial__testing.md#1",
+          "tutorial__testing.md#2",
+          "async.md#1",
+          "tutorial__dependencies.md#10",
+          "advanced__events.md#8"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 18,
+        "latency": 0.6066497080028057,
+        "context_chars": 4232,
+        "chunk_ids": [
+          "async.md#30",
+          "async.md#1",
+          "tutorial__first-steps.md#22",
+          "tutorial__dependencies.md#10",
+          "async.md#33"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.25,
+        "ndcg": 0.43067655807339306,
+        "evidence_recall": 1.0,
+        "id": 19,
+        "latency": 0.5816382919438183,
+        "context_chars": 4924,
+        "chunk_ids": [
+          "deployment__docker.md#16",
+          "deployment__docker.md#24",
+          "deployment__docker.md#17",
+          "deployment__docker.md#10",
+          "deployment__docker.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "evidence_recall": 1.0,
+        "id": 20,
+        "latency": 0.5664281658828259,
+        "context_chars": 4524,
+        "chunk_ids": [
+          "deployment__docker.md#30",
+          "deployment__docker.md#32",
+          "deployment__docker.md#28",
+          "deployment__docker.md#33",
+          "deployment__docker.md#6"
+        ]
+      }
+    ]
+  },
+  "end_to_end": null
+}
