@@ -1,0 +1,1858 @@
+{
+  "gen:3416b204b57b18fb064981a5": {
+    "answer": "Because FastAPI evaluates path operations in the order they are defined. If `/users/{user_id}` is declared before `/users/me`, the `{user_id}` pattern will also match the literal path `/users/me`, treating `\"me\"` as a `user_id` value. Declaring `/users/me` first ensures it is matched first, preventing the variable route from capturing that specific path.",
+    "retrieval_latency": 0.02773183397948742,
+    "generation_latency": 0.9639293330255896,
+    "latency": 0.991661167005077,
+    "prompt_tokens": 1135,
+    "completion_tokens": 96
+  },
+  "judge:32dc673b643126d46aef7042": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "Path operations are evaluated in order.",
+          "supported": 1
+        },
+        {
+          "claim": "If /users/{user_id} came first, it would also match /users/me and treat 'me' as the value of user_id.",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "FastAPI evaluates path operations in the order they are defined.",
+          "supported": 1
+        },
+        {
+          "claim": "If /users/{user_id} is declared before /users/me, the {user_id} pattern will also match the literal path /users/me, treating \"me\" as a user_id value.",
+          "supported": 1
+        },
+        {
+          "claim": "Declaring /users/me first ensures it is matched first, preventing the variable route from capturing that specific path.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:318c3685508d18ca1878a44c": {
+    "answer": "Because FastAPI evaluates path operations in the order they are declared. If `/users/{user_id}` is defined first, it will match the literal path `/users/me` as a parameter value (`user_id=\"me\"`). Declaring `/users/me` first ensures that the specific route is matched before the generic parameterized route.",
+    "retrieval_latency": 0.5872009170707315,
+    "generation_latency": 0.39711908297613263,
+    "latency": 0.9843200000468642,
+    "prompt_tokens": 1212,
+    "completion_tokens": 81
+  },
+  "judge:4a96522f72038055a0f54de5": {
+    "context_precision": 0.75,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "Path operations are evaluated in order.",
+          "supported": 1
+        },
+        {
+          "claim": "If /users/{user_id} came first, it would also match /users/me and treat 'me' as the value of user_id.",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "FastAPI evaluates path operations in the order they are declared",
+          "supported": 1
+        },
+        {
+          "claim": "If `/users/{user_id}` is defined before `/users/me`, the `/users/{user_id}` route will match `/users/me` with `user_id=\"me\"`",
+          "supported": 1
+        },
+        {
+          "claim": "Declaring `/users/me` before `/users/{user_id}` ensures the specific route is matched before the generic parameterized route",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:456ce4fb50d965881737a562": {
+    "answer": "Use the **`:path`** converter in the route path.  \nFor example:\n\n```python\n@app.get(\"/files/{file_path:path}\")\nasync def read_file(file_path: str):\n    return {\"file_path\": file_path}\n```\n\nThe `:path` suffix tells FastAPI (via Starlette) that the `file_path` parameter should match the entire remaining part of the URL, including any slashes. This allows the parameter to capture a full file path such as `home/johndoe/myfile.txt`.",
+    "retrieval_latency": 0.03128420817665756,
+    "generation_latency": 0.5450852909125388,
+    "latency": 0.5763694990891963,
+    "prompt_tokens": 1414,
+    "completion_tokens": 127
+  },
+  "judge:4814d1e0d32f97bb35f08a76": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "Declare it with the :path convertor",
+          "supported": 1
+        },
+        {
+          "claim": "Example syntax /files/{file_path:path}",
+          "supported": 1
+        },
+        {
+          "claim": "The parameter matches any path",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "Use the `:path` converter in the route path to capture a whole file path containing slashes",
+          "supported": 1
+        },
+        {
+          "claim": "Example: `@app.get(\"/files/{file_path:path}\")` with function `read_file(file_path: str)` returns the captured path",
+          "supported": 1
+        },
+        {
+          "claim": "The `:path` suffix tells FastAPI (via Starlette) that the parameter should match the entire remaining part of the URL, including any slashes",
+          "supported": 1
+        },
+        {
+          "claim": "This allows the parameter to capture a full file path such as `home/johndoe/myfile.txt`",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:804a9565c01068c0af683825": {
+    "answer": "Use Starlette’s `:path` converter in the route definition:\n\n```python\n@app.get(\"/files/{file_path:path}\")\nasync def read_file(file_path: str):\n    return {\"file_path\": file_path}\n```\n\nThe `:path` suffix tells FastAPI to capture the entire remainder of the URL (including any `/` characters) as the `file_path` parameter.",
+    "retrieval_latency": 0.5881812078878284,
+    "generation_latency": 0.5397384997922927,
+    "latency": 1.127919707680121,
+    "prompt_tokens": 930,
+    "completion_tokens": 98
+  },
+  "judge:ac9b8d2d2d74319bcace84a2": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "You can declare a path parameter with the :path convertor",
+          "supported": 1
+        },
+        {
+          "claim": "Example syntax is /files/{file_path:path}",
+          "supported": 1
+        },
+        {
+          "claim": "This makes the parameter match any path",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "Use Starlette’s `:path` converter in the route definition",
+          "supported": 1
+        },
+        {
+          "claim": "Provide code snippet `@app.get(\"/files/{file_path:path}\") async def read_file(file_path: str): return {\"file_path\": file_path}`",
+          "supported": 1
+        },
+        {
+          "claim": "The `:path` suffix tells FastAPI to capture the entire remainder of the URL (including any `/` characters) as the `file_path` parameter",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:32f799ea519355cbbef61b25": {
+    "answer": "The following string values are interpreted as **False** for a boolean query parameter:\n\n- `\"0\"`\n- `\"false\"` (any case variation, e.g., `\"False\"`, `\"FALSE\"`)\n- `\"off\"` (any case variation)\n- `\"no\"` (any case variation)\n\nAny other value (including an empty value `?short=` or an unrecognized string like `?short=maybe`) will trigger a 422 validation error.",
+    "retrieval_latency": 0.032250416930764914,
+    "generation_latency": 0.4897509580478072,
+    "latency": 0.5220013749785721,
+    "prompt_tokens": 1356,
+    "completion_tokens": 133
+  },
+  "judge:08028adb20657e60ec9d0966": {
+    "context_precision": 0.3333333333333333,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "The string values \"0\", \"false\", \"off\", and \"no\" (including case variations) are converted to False for a bool query parameter.",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "The string values \"0\", \"false\" (any case variation), \"off\" (any case variation), and \"no\" (any case variation) are converted to False for a boolean query parameter",
+          "supported": 1
+        },
+        {
+          "claim": "Any other value, including an empty value or an unrecognized string, results in a 422 validation error",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:01bf4bd4201ae9629005a40c": {
+    "answer": "Values that are interpreted as **False** for a `bool` query parameter are:\n\n- `0`\n- `false`\n- `off`\n- `no`\n\nAny case variation of these strings (e.g., `False`, `FALSE`, `Off`, `NO`, etc.) is also converted to `False`.",
+    "retrieval_latency": 0.594870625063777,
+    "generation_latency": 0.45609741704538465,
+    "latency": 1.0509680421091616,
+    "prompt_tokens": 1177,
+    "completion_tokens": 92
+  },
+  "judge:9ae94f248e023678276bcf6e": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "The string values \"0\", \"false\", \"off\", and \"no\" (including case variations) are converted to False for a bool query parameter.",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "The string \"0\" is converted to False for a bool query parameter",
+          "supported": 1
+        },
+        {
+          "claim": "The string \"false\" is converted to False for a bool query parameter",
+          "supported": 1
+        },
+        {
+          "claim": "The string \"off\" is converted to False for a bool query parameter",
+          "supported": 1
+        },
+        {
+          "claim": "The string \"no\" is converted to False for a bool query parameter",
+          "supported": 1
+        },
+        {
+          "claim": "Any case variation of these strings (e.g., \"False\", \"FALSE\", \"Off\", \"NO\") is also converted to False",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:19add718060d2b99535ee26e": {
+    "answer": "You pass `deprecated=True` to `Query`.",
+    "retrieval_latency": 0.03131466708146036,
+    "generation_latency": 0.24596237484365702,
+    "latency": 0.2772770419251174,
+    "prompt_tokens": 1429,
+    "completion_tokens": 26
+  },
+  "judge:d89de9cde3848f105a39366e": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "Pass deprecated=True to Query to mark a query parameter as deprecated in the docs.",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "You pass deprecated=True to Query to indicate a query parameter is deprecated in the docs.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:45deea050d25e0c3d617b2d1": {
+    "answer": "You pass `deprecated=True` to `Query`.",
+    "retrieval_latency": 0.6081557089928538,
+    "generation_latency": 0.5043775418307632,
+    "latency": 1.112533250823617,
+    "prompt_tokens": 1082,
+    "completion_tokens": 26
+  },
+  "judge:272f9549f18ab7b34616930f": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "Pass deprecated=True to Query",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "The parameter to indicate deprecation is deprecated=True",
+          "supported": 1
+        },
+        {
+          "claim": "You pass deprecated=True to Query",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:5f26676fb7a0df51002221fa": {
+    "answer": "FastAPI uses the `response_model` when both a return type annotation and a `response_model` are declared. The `response_model` takes priority.",
+    "retrieval_latency": 0.04596416698768735,
+    "generation_latency": 0.5146212500985712,
+    "latency": 0.5605854170862585,
+    "prompt_tokens": 1285,
+    "completion_tokens": 50
+  },
+  "judge:d63bb015a2d3de18dd1d3ddd": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "response_model takes priority over the return type annotation.",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "FastAPI uses the response_model when both a return type annotation and a response_model are declared, with response_model taking priority.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:ff992bb2fd4dedd55c6d3a6b": {
+    "answer": "FastAPI uses the `response_model` parameter. If both a return type annotation and a `response_model` are declared, the `response_model` takes priority and is used for validation, documentation, and output filtering.",
+    "retrieval_latency": 0.6208301668521017,
+    "generation_latency": 0.573058667127043,
+    "latency": 1.1938888339791447,
+    "prompt_tokens": 1296,
+    "completion_tokens": 64
+  },
+  "judge:74643704081142e1415f45f2": {
+    "context_precision": 0.8333333333333333,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "response_model takes priority over the return type annotation",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "FastAPI uses the response_model parameter.",
+          "supported": 1
+        },
+        {
+          "claim": "If both a return type annotation and a response_model are declared, the response_model takes priority.",
+          "supported": 1
+        },
+        {
+          "claim": "The response_model is used for validation, documentation, and output filtering.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:c6ee5875b58c2d2911dfa9a2": {
+    "answer": "You should **raise** an `HTTPException`.  \nIf you raise it inside a utility function that is called by a path‑operation function, the exception propagates out of the utility, aborts the remaining code in the path‑operation, and FastAPI immediately sends the HTTP error response to the client.",
+    "retrieval_latency": 0.041581915924325585,
+    "generation_latency": 0.4675353339407593,
+    "latency": 0.5091172498650849,
+    "prompt_tokens": 1247,
+    "completion_tokens": 88
+  },
+  "judge:23ae32a113b4c4da65caaeb8": {
+    "context_precision": 0.8333333333333333,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "You raise it, not return it.",
+          "supported": 1
+        },
+        {
+          "claim": "Raising it inside a utility function stops the rest of the path operation code from running and the HTTP error is sent to the client.",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "You should raise an HTTPException rather than return it",
+          "supported": 1
+        },
+        {
+          "claim": "If you raise an HTTPException inside a utility function called by a path operation, it aborts the rest of the path operation code and FastAPI immediately sends the HTTP error response to the client",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:8ac495f23254ffbff0ebf965": {
+    "answer": "You should **raise** an `HTTPException`.  \nIf you raise it inside a utility function that is called from a path‑operation function, the exception propagates out of the utility, aborts the remaining code in the path‑operation, and immediately sends the HTTP error response to the client.",
+    "retrieval_latency": 0.6156681668944657,
+    "generation_latency": 0.45894275000318885,
+    "latency": 1.0746109168976545,
+    "prompt_tokens": 1203,
+    "completion_tokens": 86
+  },
+  "judge:3ae2a9b5ea85d81d7c997ce7": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "You raise it, not return it.",
+          "supported": 1
+        },
+        {
+          "claim": "Raising it inside a utility function stops the rest of the path operation code from running and the HTTP error is sent to the client.",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "You should raise an HTTPException rather than return it",
+          "supported": 1
+        },
+        {
+          "claim": "If you raise an HTTPException inside a utility function called by a path operation, the exception propagates out, aborts the remaining code in the path operation, and immediately sends the HTTP error response to the client",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:c7462fc0e50d60dab57f11c8": {
+    "answer": "You override the **`RequestValidationError`** exception to customize how FastAPI handles invalid request data.",
+    "retrieval_latency": 0.0423229169100523,
+    "generation_latency": 0.24269779212772846,
+    "latency": 0.28502070903778076,
+    "prompt_tokens": 1200,
+    "completion_tokens": 39
+  },
+  "judge:78186165572e414480107d40": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "The exception to override is RequestValidationError",
+          "supported": 1
+        },
+        {
+          "claim": "Use @app.exception_handler(RequestValidationError) to customize handling",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "You override the RequestValidationError exception to customize how FastAPI handles invalid request data.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:18ef655c14af25d6d0f8c767": {
+    "answer": "You override the **`RequestValidationError`** exception.",
+    "retrieval_latency": 0.5305930420290679,
+    "generation_latency": 0.33621295797638595,
+    "latency": 0.8668060000054538,
+    "prompt_tokens": 1041,
+    "completion_tokens": 27
+  },
+  "judge:2c22e2c7f1f5705957022ff1": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reference_claims": [
+        {
+          "claim": "The exception to override is RequestValidationError",
+          "supported": 1
+        },
+        {
+          "claim": "You override it using @app.exception_handler(RequestValidationError)",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "You override the RequestValidationError exception.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:62b8be1f712beb83654fa918": {
+    "answer": "A dependency that uses `yield` always executes its exit code **after** the response has been sent to the client.  \nFastAPI guarantees that the code after the `yield` runs only once the response is finished, so there is no way to make a `yield`‑based dependency close (or perform any cleanup) *before* the response is returned.  \n\nIf you need cleanup to happen before the response is sent, you must use a normal dependency that returns a value (no `yield`) or perform the cleanup in the path operation itself. Background tasks, on the other hand, run after the response as well.",
+    "retrieval_latency": 0.03802458290010691,
+    "generation_latency": 0.6286464999429882,
+    "latency": 0.6666710828430951,
+    "prompt_tokens": 1306,
+    "completion_tokens": 258
+  },
+  "judge:ab5dcfef5be9678aea724a03": {
+    "context_precision": 0.95,
+    "context_recall": 0.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "reference_claims": [
+        {
+          "claim": "Use Depends(scope=\"function\"): the dependency is closed after the path operation function returns but before the response is sent.",
+          "supported": 0
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "A dependency that uses `yield` always executes its exit code after the response has been sent to the client.",
+          "supported": 1
+        },
+        {
+          "claim": "There is no way to make a `yield`‑based dependency close or perform cleanup before the response is returned; you must use a normal dependency or handle cleanup in the path operation.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:670744475e3a7560fbb40ceb": {
+    "answer": "By setting the dependency’s `scope` to `\"function\"` when you declare it with `Depends`.  \nWith `scope=\"function\"` FastAPI starts the dependency before the path‑operation function, runs the code after the `yield` **after the path‑operation function returns but before the response is sent**. This causes the exit code (the `finally` block or code after `yield`) to execute before the client receives the response.",
+    "retrieval_latency": 0.5951608750037849,
+    "generation_latency": 0.34718416607938707,
+    "latency": 0.942345041083172,
+    "prompt_tokens": 1120,
+    "completion_tokens": 107
+  },
+  "judge:3c09b2e2ff804682fc15a837": {
+    "context_precision": 0.8666666666666667,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "reference_claims": [
+        {
+          "claim": "Using Depends with scope=\"function\" closes the dependency after the path operation function returns",
+          "supported": 1
+        },
+        {
+          "claim": "Using Depends with scope=\"function\" closes the dependency before the response is sent to the client",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "Setting the dependency’s scope to \"function\" when you declare it with Depends causes FastAPI to close the dependency before the response is sent",
+          "supported": 1
+        },
+        {
+          "claim": "With scope=\"function\" FastAPI starts the dependency before the path‑operation function, runs the code after the yield after the path‑operation function returns but before the response is sent",
+          "supported": 1
+        },
+        {
+          "claim": "This causes the exit code (the finally block or code after yield) to execute before the client receives the response",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:6ed37efc610c15afda9f8e1e": {
+    "answer": "You should re‑raise the original exception (e.g., with a plain `raise`). This ensures the exception propagates instead of being swallowed.",
+    "retrieval_latency": 0.03413362498395145,
+    "generation_latency": 0.6304373750463128,
+    "latency": 0.6645710000302643,
+    "prompt_tokens": 1129,
+    "completion_tokens": 48
+  },
+  "judge:ca7abbdf105f076944aa1608": {
+    "context_precision": 1.0,
+    "context_recall": 0.3333333333333333,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "You should re‑raise the original exception using raise",
+          "supported": 1
+        },
+        {
+          "claim": "If you do not re‑raise, the client gets a 500 error",
+          "supported": 0
+        },
+        {
+          "claim": "If you do not re‑raise, the server has no log of what happened",
+          "supported": 0
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "You should re‑raise the original exception (e.g., with a plain `raise`) if you catch an exception inside a dependency that uses `yield` and you do not raise another HTTPException",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:0fbb54d53020f50ce1d84fb2": {
+    "answer": "After catching an exception inside a dependency that uses `yield`, you should **re‑raise the original exception** (e.g., with a plain `raise`). This ensures FastAPI can detect the error and handle it appropriately.",
+    "retrieval_latency": 0.5691602909937501,
+    "generation_latency": 0.28220649994909763,
+    "latency": 0.8513667909428477,
+    "prompt_tokens": 1260,
+    "completion_tokens": 65
+  },
+  "judge:2b3cd4a8427276b3dca09cb1": {
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "You should re‑raise the original exception using raise",
+          "supported": 1
+        },
+        {
+          "claim": "If you do not re‑raise, the client receives a 500 error and the server has no log of the error",
+          "supported": 0
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "After catching an exception inside a dependency that uses yield, you should re‑raise the original exception (e.g., with a plain raise) so FastAPI can detect and handle the error.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:898daef88a6c0329bc891d7e": {
+    "answer": "No, a JWT token is **not encrypted** – it is only a signed string.  \nThe server trusts it by verifying the signature that was added when the token was created. If the signature matches the expected secret/key and algorithm, the server knows the token was issued by it and has not been tampered with.",
+    "retrieval_latency": 0.032833874924108386,
+    "generation_latency": 0.48302720789797604,
+    "latency": 0.5158610828220844,
+    "prompt_tokens": 1421,
+    "completion_tokens": 94
+  },
+  "judge:e800c7c027d710ae65052c80": {
+    "context_precision": 0.75,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "It is not encrypted, so anyone can read its contents",
+          "supported": 1
+        },
+        {
+          "claim": "but it is signed, so the server can verify that it issued the token and detect modifications",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "A JWT token is not encrypted – it is only a signed string.",
+          "supported": 1
+        },
+        {
+          "claim": "The server trusts a JWT token by verifying its signature that was added when the token was created.",
+          "supported": 1
+        },
+        {
+          "claim": "If the signature matches the expected secret/key and algorithm, the server knows the token was issued by it and has not been tampered with.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:558a1de8dd11300754126c43": {
+    "answer": "No. A JWT token is **not encrypted** – its payload is just Base64‑URL encoded JSON, so anyone can read it.  \nThe server trusts the token because it is **signed**. When the server issues a token it signs the header and payload with a secret key (or a private key for asymmetric algorithms). The recipient can verify the signature with the corresponding secret/public key; if the token was altered, the signature will not match and the token will be rejected.",
+    "retrieval_latency": 0.6148056669626385,
+    "generation_latency": 0.4760727919638157,
+    "latency": 1.0908784589264542,
+    "prompt_tokens": 1076,
+    "completion_tokens": 115
+  },
+  "judge:2a04678a8b4068a8fdeb8ec2": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 0.75,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "JWT token is not encrypted",
+          "supported": 1
+        },
+        {
+          "claim": "Anyone can read its contents",
+          "supported": 1
+        },
+        {
+          "claim": "JWT token is signed",
+          "supported": 1
+        },
+        {
+          "claim": "The server can verify that it issued the token",
+          "supported": 1
+        },
+        {
+          "claim": "The server can detect modifications",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "A JWT token is not encrypted – its payload is just Base64‑URL encoded JSON, so anyone can read it.",
+          "supported": 1
+        },
+        {
+          "claim": "The server trusts the token because it is signed.",
+          "supported": 1
+        },
+        {
+          "claim": "The server signs the header and payload with a secret key (or a private key for asymmetric algorithms).",
+          "supported": 0
+        },
+        {
+          "claim": "The recipient can verify the signature with the corresponding secret/public key; if the token was altered, the signature will not match and the token will be rejected.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:05441f42952d4ce3ffe7d5b0": {
+    "answer": "The tutorial recommends using the **`pwdlib`** library with the **Argon2** hashing algorithm.",
+    "retrieval_latency": 0.03201062511652708,
+    "generation_latency": 0.5861494580749422,
+    "latency": 0.6181600831914693,
+    "prompt_tokens": 1360,
+    "completion_tokens": 43
+  },
+  "judge:383dd46c3082354d5270d229": {
+    "context_precision": 0.8666666666666667,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "reference_claims": [
+        {
+          "claim": "The pwdlib library is recommended",
+          "supported": 1
+        },
+        {
+          "claim": "The Argon2 algorithm is recommended",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "The tutorial recommends using the pwdlib library",
+          "supported": 1
+        },
+        {
+          "claim": "The tutorial recommends using the Argon2 hashing algorithm",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:89d50d349f7416b0a78aa316": {
+    "answer": "The tutorial recommends using the **`pwdlib`** library with the **Argon2** hashing algorithm.",
+    "retrieval_latency": 0.6345054579433054,
+    "generation_latency": 0.3256166251376271,
+    "latency": 0.9601220830809325,
+    "prompt_tokens": 1273,
+    "completion_tokens": 42
+  },
+  "judge:85f90dd82883561ce2707a40": {
+    "context_precision": 0.8875,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "reference_claims": [
+        {
+          "claim": "The tutorial recommends the pwdlib library",
+          "supported": 1
+        },
+        {
+          "claim": "The tutorial recommends the Argon2 algorithm",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "The tutorial recommends using the pwdlib library with the Argon2 hashing algorithm.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:ce88bc8a5f11f815da578537": {
+    "answer": "The outermost middleware runs first on an incoming request. In other words, the last middleware you add (the outermost layer) is the first one to process the request.",
+    "retrieval_latency": 0.03869866603054106,
+    "generation_latency": 0.3786096670664847,
+    "latency": 0.41730833309702575,
+    "prompt_tokens": 1158,
+    "completion_tokens": 82
+  },
+  "judge:d22115e99772cbcf5982bbfe": {
+    "context_precision": 0.75,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "The last added middleware is the outermost one",
+          "supported": 1
+        },
+        {
+          "claim": "The outermost middleware runs first on the request path",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "The outermost middleware runs first on an incoming request.",
+          "supported": 1
+        },
+        {
+          "claim": "The last middleware you add is the outermost layer.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:13d701bc47f3621a9c7e41c4": {
+    "answer": "The outermost middleware (the last one added) runs first on an incoming request.",
+    "retrieval_latency": 0.4985281659755856,
+    "generation_latency": 0.5037737919483334,
+    "latency": 1.002301957923919,
+    "prompt_tokens": 823,
+    "completion_tokens": 35
+  },
+  "judge:851e389d0c243f279f657db2": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "The last added middleware is the outermost one",
+          "supported": 1
+        },
+        {
+          "claim": "The outermost runs first on the request path",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "The outermost middleware (the last one added) runs first on an incoming request.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:f75697f3583c2026f91f27c0": {
+    "answer": "No. If `allow_credentials` is set to `True`, `allow_origins`, `allow_methods`, and `allow_headers` cannot be set to `['*']`; they must be explicitly specified.",
+    "retrieval_latency": 0.032807332929223776,
+    "generation_latency": 0.576896833954379,
+    "latency": 0.6097041668836027,
+    "prompt_tokens": 1341,
+    "completion_tokens": 63
+  },
+  "judge:3e2ffad2a555542d564dc088": {
+    "context_precision": 0.5,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "When allow_credentials is True, allow_origins, allow_methods and allow_headers cannot be ['*']; they must be specified explicitly.",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "If allow_credentials is set to True, allow_origins cannot be set to ['*']",
+          "supported": 1
+        },
+        {
+          "claim": "If allow_credentials is set to True, allow_methods cannot be set to ['*']",
+          "supported": 1
+        },
+        {
+          "claim": "If allow_credentials is set to True, allow_headers cannot be set to ['*']",
+          "supported": 1
+        },
+        {
+          "claim": "When allow_credentials is True, allow_origins, allow_methods, and allow_headers must be explicitly specified",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:4463ef130e405a02d474549c": {
+    "answer": "No. When `allow_credentials` is set to `True`, `allow_origins`, `allow_methods`, and `allow_headers` cannot be set to `['*']`; they must be explicitly specified.",
+    "retrieval_latency": 0.5848176670260727,
+    "generation_latency": 0.24058741610497236,
+    "latency": 0.8254050831310451,
+    "prompt_tokens": 1016,
+    "completion_tokens": 68
+  },
+  "judge:72e9bdc1542f08e38529a240": {
+    "context_precision": 0.9166666666666666,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "When allow_credentials is True, allow_origins, allow_methods and allow_headers cannot be ['*']; they must be specified explicitly.",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "When allow_credentials is set to True, allow_origins cannot be set to ['*']",
+          "supported": 1
+        },
+        {
+          "claim": "When allow_credentials is set to True, allow_methods cannot be set to ['*']",
+          "supported": 1
+        },
+        {
+          "claim": "When allow_credentials is set to True, allow_headers cannot be set to ['*']",
+          "supported": 1
+        },
+        {
+          "claim": "When allow_credentials is True, allow_origins, allow_methods, and allow_headers must be explicitly specified",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:9b8338996d4c497f9bf7d001": {
+    "answer": "Browsers cache CORS responses for **600 seconds** by default when using `CORSMiddleware`.  \nThis duration is controlled by the `max_age` parameter.",
+    "retrieval_latency": 0.03750879201106727,
+    "generation_latency": 0.40953383315354586,
+    "latency": 0.4470426251646131,
+    "prompt_tokens": 1082,
+    "completion_tokens": 59
+  },
+  "judge:f17958db0df23d6ccd199b00": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "600 seconds by default",
+          "supported": 1
+        },
+        {
+          "claim": "controlled by max_age",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "Browsers cache CORS responses for 600 seconds by default when using CORSMiddleware.",
+          "supported": 1
+        },
+        {
+          "claim": "The duration is controlled by the max_age parameter.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:1bd7ce94ee4ce17a16838b47": {
+    "answer": "Browsers cache CORS responses for **600 seconds** by default when using `CORSMiddleware`.  \nThis duration is controlled by the `max_age` parameter.",
+    "retrieval_latency": 0.5950464170891792,
+    "generation_latency": 0.218447582796216,
+    "latency": 0.8134939998853952,
+    "prompt_tokens": 1014,
+    "completion_tokens": 60
+  },
+  "judge:c92ce3370e8bd30f042a3293": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "600 seconds by default",
+          "supported": 1
+        },
+        {
+          "claim": "controlled by max_age",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "Browsers cache CORS responses for 600 seconds by default when using CORSMiddleware.",
+          "supported": 1
+        },
+        {
+          "claim": "This duration is controlled by the max_age parameter.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:739bcd51fa56f9515ce78967": {
+    "answer": "`check_same_thread=False` is set so that the same SQLite database file can be accessed from multiple threads.  \nFastAPI may handle a single request using more than one thread (for example, when dependencies run concurrently). SQLite, by default, allows a connection to be used only in the thread that created it. Setting `check_same_thread` to `False` disables this restriction, letting FastAPI share the same database connection across threads while still using a single SQLModel session per request.",
+    "retrieval_latency": 0.032033208990469575,
+    "generation_latency": 0.48944595898501575,
+    "latency": 0.5214791679754853,
+    "prompt_tokens": 1328,
+    "completion_tokens": 116
+  },
+  "judge:83a0c66750d0d70b6066b7d0": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 0.6666666666666666,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "Setting check_same_thread to False lets FastAPI use the same SQLite database in different threads.",
+          "supported": 1
+        },
+        {
+          "claim": "A single request can use more than one thread (for example in dependencies).",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "check_same_thread=False is set so that the same SQLite database file can be accessed from multiple threads",
+          "supported": 1
+        },
+        {
+          "claim": "SQLite, by default, allows a connection to be used only in the thread that created it",
+          "supported": 0
+        },
+        {
+          "claim": "Setting check_same_thread to False disables this restriction, letting FastAPI share the same database connection across threads while still using a single SQLModel session per request",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:49ed06dc10652d3573ed9687": {
+    "answer": "`check_same_thread=False` is set so that the same SQLite database file can be accessed from multiple threads.  \nFastAPI may handle a single request using more than one thread (for example, when dependencies run concurrently). SQLite, by default, allows a connection to be used only in the thread that created it. Setting `check_same_thread` to `False` disables this restriction, letting FastAPI share the same database connection across threads while still using a single SQLModel session per request.",
+    "retrieval_latency": 0.7144168328959495,
+    "generation_latency": 0.477959374897182,
+    "latency": 1.1923762077931315,
+    "prompt_tokens": 1076,
+    "completion_tokens": 115
+  },
+  "judge:e4298c60ef2da03855999a06": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 0.75,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "Using check_same_thread=False lets FastAPI use the same SQLite database in different threads",
+          "supported": 1
+        },
+        {
+          "claim": "A single request can use more than one thread (for example in dependencies)",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "check_same_thread=False is set so that the same SQLite database file can be accessed from multiple threads.",
+          "supported": 1
+        },
+        {
+          "claim": "FastAPI may handle a single request using more than one thread (for example, when dependencies run concurrently).",
+          "supported": 1
+        },
+        {
+          "claim": "SQLite, by default, allows a connection to be used only in the thread that created it.",
+          "supported": 0
+        },
+        {
+          "claim": "Setting check_same_thread to False disables this restriction, letting FastAPI share the same database connection across threads while still using a single SQLModel session per request.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:f707668123cde5a6a96053d4": {
+    "answer": "Use Celery (or a similar external task queue) instead of FastAPI’s `BackgroundTasks` when:\n\n1. **Heavy or long‑running work** – The task takes a long time or is CPU‑intensive, and you don’t want to tie up the FastAPI worker process.\n2. **Multiple workers or servers** – You need the task to run in a separate process or on a different machine, possibly scaling horizontally.\n3. **Reliability and persistence** – You want the task to survive worker restarts, be retried on failure, and be monitored through a broker (RabbitMQ, Redis, etc.).\n4. **Shared state is not required** – The task does not need to access in‑memory variables or objects from the FastAPI app; it can operate independently.\n\nIf the background work is lightweight, short‑lived, and can safely run in the same process (e.g., sending an email, logging, simple data processing), `BackgroundTasks` is sufficient and simpler to use.",
+    "retrieval_latency": 0.039055125089362264,
+    "generation_latency": 0.4436135001014918,
+    "latency": 0.4826686251908541,
+    "prompt_tokens": 1107,
+    "completion_tokens": 225
+  },
+  "judge:9521f1739356be79681ff6bc": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 0.8,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "Use Celery for heavy background computation that does not need to run in the same process",
+          "supported": 1
+        },
+        {
+          "claim": "BackgroundTasks is suitable for small tasks that need access to the same FastAPI app's objects",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "Use Celery when you have heavy or long‑running work that would tie up the FastAPI worker process",
+          "supported": 1
+        },
+        {
+          "claim": "Use Celery when you need to run background tasks in multiple processes or on multiple servers",
+          "supported": 1
+        },
+        {
+          "claim": "Use Celery for reliability and persistence features such as task retries and monitoring through a broker",
+          "supported": 0
+        },
+        {
+          "claim": "Use Celery when the task does not need to share in‑memory variables or objects from the FastAPI app",
+          "supported": 1
+        },
+        {
+          "claim": "BackgroundTasks is sufficient for lightweight, short‑lived tasks like sending an email or logging",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:a298988c983fb19e692f7b21": {
+    "answer": "Use Celery (or a similar external task queue) when:\n\n* The background work is **heavy or long‑running** and you don’t need it to run in the same process as the FastAPI app.\n* You need to **scale out** the workers across multiple processes or servers.\n* The task requires **shared state** that can’t be accessed from the FastAPI process, or you need a dedicated message/job queue (e.g., RabbitMQ, Redis).\n\nIf the task is small, quick, and can share memory or objects with the FastAPI app, `BackgroundTasks` is sufficient.",
+    "retrieval_latency": 0.4818363750819117,
+    "generation_latency": 0.407400457886979,
+    "latency": 0.8892368329688907,
+    "prompt_tokens": 913,
+    "completion_tokens": 137
+  },
+  "judge:0c5818c2a0e5d5d6da112532": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "Heavy background computation that does not need to run in the same process should use a tool like Celery",
+          "supported": 1
+        },
+        {
+          "claim": "BackgroundTasks is appropriate for small tasks that need access to the same FastAPI app's objects",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "Use Celery when the background work is heavy or long‑running and you don’t need it to run in the same process as the FastAPI app.",
+          "supported": 1
+        },
+        {
+          "claim": "Use Celery when you need to scale out workers across multiple processes or servers.",
+          "supported": 1
+        },
+        {
+          "claim": "Use Celery when the task requires shared state that can’t be accessed from the FastAPI process, or you need a dedicated message/job queue like RabbitMQ or Redis.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:3e9d1bdeb2006b85bc5e2247": {
+    "answer": "No. According to the documentation, test functions that use `TestClient` should be declared with a normal `def`, not `async def`. The calls to the client are synchronous, so you don’t need `await` in the test code.",
+    "retrieval_latency": 0.04629699978977442,
+    "generation_latency": 0.45879583386704326,
+    "latency": 0.5050928336568177,
+    "prompt_tokens": 1277,
+    "completion_tokens": 82
+  },
+  "judge:d69502692ac02cb9e4441bf5": {
+    "context_precision": 0.3333333333333333,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "Test functions that use TestClient should be declared as normal def functions, not async def",
+          "supported": 1
+        },
+        {
+          "claim": "Calls to the TestClient in these test functions do not use await",
+          "supported": 1
+        },
+        {
+          "claim": "This allows pytest to be used directly without complications",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "Test functions that use TestClient should be declared with a normal def, not async def.",
+          "supported": 1
+        },
+        {
+          "claim": "Calls to the TestClient in test functions are synchronous and do not require await.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:f5e5a9a6a25c936e5e1d32a0": {
+    "answer": "No. Test functions that use `TestClient` should be plain `def` functions, not `async def`. The `TestClient` calls are synchronous, so you can write the tests with normal `def` and ordinary `assert` statements.",
+    "retrieval_latency": 0.8130728749092668,
+    "generation_latency": 0.277226832928136,
+    "latency": 1.0902997078374028,
+    "prompt_tokens": 1109,
+    "completion_tokens": 68
+  },
+  "judge:1fcc3f813e4f9913c5fe020e": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "Test functions that use TestClient should be declared as normal def functions, not async def",
+          "supported": 1
+        },
+        {
+          "claim": "Calls to the TestClient do not use await",
+          "supported": 1
+        },
+        {
+          "claim": "pytest can be used directly with TestClient without complications",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "Test functions that use TestClient should be plain def functions, not async def.",
+          "supported": 1
+        },
+        {
+          "claim": "The TestClient calls are synchronous, so you can write the tests with normal def and ordinary assert statements.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:44dea68327e9d2d673a2fd91": {
+    "answer": "When a path‑operation function is declared with a normal `def` instead of `async def`, FastAPI runs it in an external thread‑pool and then awaits the result. This means the function is executed in a separate thread rather than blocking the main event loop.",
+    "retrieval_latency": 0.04204466682858765,
+    "generation_latency": 0.25247954204678535,
+    "latency": 0.294524208875373,
+    "prompt_tokens": 1193,
+    "completion_tokens": 85
+  },
+  "judge:c2424746b7fd20adcadb01fe": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "When declared with a normal def, the path operation function is run in an external threadpool",
+          "supported": 1
+        },
+        {
+          "claim": "The function is then awaited",
+          "supported": 1
+        },
+        {
+          "claim": "It is not called directly",
+          "supported": 1
+        },
+        {
+          "claim": "Therefore it does not block the server",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "FastAPI runs a path operation function declared with a normal def in an external thread‑pool and then awaits the result, executing it in a separate thread rather than blocking the main event loop.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:70060c1431318d74c5c10763": {
+    "answer": "When a path‑operation function is declared with a normal `def` instead of `async def`, FastAPI runs it in an external thread‑pool and then awaits the result. This is done so that the function does not block the event loop.",
+    "retrieval_latency": 0.6007475829683244,
+    "generation_latency": 0.5485666249878705,
+    "latency": 1.1493142079561949,
+    "prompt_tokens": 1168,
+    "completion_tokens": 74
+  },
+  "judge:c8505ae48e7ae0641396a2ea": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "When a path operation function is declared with a normal def instead of async def, it is run in an external threadpool.",
+          "supported": 1
+        },
+        {
+          "claim": "The execution of that function is then awaited.",
+          "supported": 1
+        },
+        {
+          "claim": "Therefore it does not block the server.",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "FastAPI runs a path‑operation function declared with a normal def in an external thread‑pool and then awaits the result so it does not block the event loop.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:aba783bd87f0090540c80546": {
+    "answer": "In the Dockerfile the `requirements.txt` is copied and installed **before** the application code so that Docker can cache that layer.  \nDependencies rarely change, while the application code does. By installing the dependencies first, the resulting image layer can be reused for subsequent builds, saving the time spent downloading and installing packages. The application code is copied later, ensuring that only changes to the code invalidate the cache for that layer.",
+    "retrieval_latency": 0.034795541083440185,
+    "generation_latency": 0.32105162483640015,
+    "latency": 0.35584716591984034,
+    "prompt_tokens": 1433,
+    "completion_tokens": 100
+  },
+  "judge:499359c945153b380f29cc5a": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "Copying requirements.txt before the application code enables use of the Docker build cache",
+          "supported": 1
+        },
+        {
+          "claim": "Requirements rarely change compared to application code",
+          "supported": 1
+        },
+        {
+          "claim": "The dependency installation layer is reused across builds when requirements are unchanged",
+          "supported": 1
+        },
+        {
+          "claim": "Application code changes frequently, so it is copied later in the Dockerfile",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "Docker can cache the layer that copies and installs requirements.txt because it is placed before the application code in the Dockerfile",
+          "supported": 1
+        },
+        {
+          "claim": "Dependencies rarely change while the application code changes frequently",
+          "supported": 1
+        },
+        {
+          "claim": "Installing dependencies first allows the image layer to be reused in subsequent builds, saving time spent downloading and installing packages",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:a51683d721925dbf5d3618a9": {
+    "answer": "In the Dockerfile the `requirements.txt` is copied and the dependencies are installed **before** the application code is copied so that Docker can cache those steps.  \nBecause the requirements file changes infrequently, Docker can reuse the cached layer that contains the installed packages when the application code changes. This avoids reinstalling all dependencies on every build, saving time and speeding up the build process.",
+    "retrieval_latency": 0.5567862088792026,
+    "generation_latency": 0.5932829168159515,
+    "latency": 1.150069125695154,
+    "prompt_tokens": 1382,
+    "completion_tokens": 92
+  },
+  "judge:395eaff31a171a8f240a4def": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reference_claims": [
+        {
+          "claim": "The ordering is used to take advantage of Docker's build cache",
+          "supported": 1
+        },
+        {
+          "claim": "Requirements files rarely change",
+          "supported": 1
+        },
+        {
+          "claim": "Thus the layer that installs dependencies can be cached and reused",
+          "supported": 1
+        },
+        {
+          "claim": "Code that changes frequently is copied in a later step",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "The requirements.txt is copied and the dependencies are installed before the application code so that Docker can cache those steps.",
+          "supported": 1
+        },
+        {
+          "claim": "Because the requirements file changes infrequently, Docker can reuse the cached layer that contains the installed packages when the application code changes.",
+          "supported": 1
+        },
+        {
+          "claim": "This avoids reinstalling all dependencies on every build, saving time and speeding up the build process.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:efa2c2851320ff302fe71de9": {
+    "answer": "When deploying FastAPI containers on Kubernetes, each container should run **one Uvicorn process**. The cluster’s load balancer and replication mechanisms handle scaling across multiple containers, so you don’t need multiple workers inside a single container.",
+    "retrieval_latency": 0.037832540925592184,
+    "generation_latency": 0.5369832080323249,
+    "latency": 0.5748157489579171,
+    "prompt_tokens": 1179,
+    "completion_tokens": 67
+  },
+  "judge:7b353c436ac8cc1a0fc670bd": {
+    "context_precision": 0.6388888888888888,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "reference_claims": [
+        {
+          "claim": "Each container should run a single Uvicorn process",
+          "supported": 1
+        },
+        {
+          "claim": "Replication is handled at the cluster level with multiple containers, so the --workers option should not be used",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "When deploying FastAPI containers on Kubernetes, each container should run a single Uvicorn process.",
+          "supported": 1
+        },
+        {
+          "claim": "The cluster’s load balancer and replication mechanisms handle scaling across multiple containers, so multiple workers inside a single container are unnecessary.",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  },
+  "gen:f21543c737b3904568f2f136": {
+    "answer": "When deploying FastAPI containers on Kubernetes, each container should run **one Uvicorn process**. The cluster’s replication and load‑balancing mechanisms handle scaling across multiple containers, so you don’t need multiple workers inside a single container.",
+    "retrieval_latency": 0.5212922079954296,
+    "generation_latency": 0.6106896670535207,
+    "latency": 1.1319818750489503,
+    "prompt_tokens": 1134,
+    "completion_tokens": 68
+  },
+  "judge:8d9dfcb3d1022172e815ef38": {
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "verdicts": {
+      "chunk_relevant": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "reference_claims": [
+        {
+          "claim": "Each container should run a single Uvicorn process",
+          "supported": 1
+        },
+        {
+          "claim": "Replication is handled at the cluster level with multiple containers",
+          "supported": 1
+        },
+        {
+          "claim": "Do not use the --workers option",
+          "supported": 1
+        }
+      ],
+      "answer_claims": [
+        {
+          "claim": "Each FastAPI container on Kubernetes should run a single Uvicorn process",
+          "supported": 1
+        },
+        {
+          "claim": "The cluster’s replication and load‑balancing mechanisms handle scaling across multiple containers",
+          "supported": 1
+        },
+        {
+          "claim": "Multiple Uvicorn workers inside a single container are not needed when using Kubernetes",
+          "supported": 1
+        }
+      ],
+      "relevance": 4
+    }
+  }
+}
