@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# Собирает и запускает демо, ждёт готовности моделей и печатает адрес.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -12,7 +11,6 @@ docker info >/dev/null 2>&1 || { echo "${red}Docker не запущен. Отк�
 grep -qE '^GROQ_API_KEY=.+' .env ||
   echo "${yellow}GROQ_API_KEY не задан в .env: будет работать только поиск.${reset}"
 
-# Если обе модели уже скачаны на компьютере, подключаем этот кэш и не качаем заново.
 host_cache="$HOME/.cache/huggingface"
 if [ -z "${HF_CACHE:-}" ] &&
   [ -d "$host_cache/hub/models--BAAI--bge-m3" ] &&
@@ -39,7 +37,6 @@ while true; do
       docker compose logs --tail 30 backend
       exit 1 ;;
   esac
-  # последняя фаза загрузки, которую сообщает сам бэкенд
   message=$(docker compose exec -T backend python -c "import json,urllib.request as u; d=json.load(u.urlopen('http://127.0.0.1:8000/api/health')); print(('ERROR ' if d['status']=='error' else '')+d['message'])" 2>/dev/null || echo "Запуск сервера…")
   case $message in
     "ERROR "*)

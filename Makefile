@@ -1,6 +1,6 @@
 .PHONY: up down logs test
 
-up: ## собрать и запустить демо одной командой
+up:
 	@./scripts/up.sh
 
 down:

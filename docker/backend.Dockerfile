@@ -9,7 +9,6 @@ ENV PYTHONUNBUFFERED=1 \
 
 WORKDIR /app
 
-# CPU-сборка PyTorch: без нескольких гигабайт библиотек CUDA.
 RUN pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
 COPY requirements.txt requirements-web.txt ./
 RUN pip install -r requirements.txt -r requirements-web.txt

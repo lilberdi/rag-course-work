@@ -34,7 +34,6 @@ export default function Demo({ health }) {
     setAsked(value)
     setRunId((id) => id + 1)
     setColumns({ A: { loading: true }, B: { loading: true } })
-    // Колонки заполняются независимо, по мере готовности ответов.
     for (const { key } of PIPELINES) {
       request('/api/ask', {
         question: value,

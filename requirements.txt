@@ -1,20 +1,15 @@
-# Python 3.11
-# Чанкинг и индексы
 langchain-text-splitters==1.2.0
 chromadb==1.5.9
 rank-bm25==0.2.2
 pypdf==7.2.0
 
-# Эмбеддинги и реранкер (локальные модели)
 sentence-transformers==6.3.0
 transformers==5.24.1
 torch==2.15.0
 
-# LLM: один клиент для OpenAI, OpenRouter, Groq и Ollama (OpenAI-совместимый API)
 openai==3.60.0
 python-dotenv==1.2.4
 
-# UI, метрики и графики
 streamlit==1.67.0
 pandas==3.1.1
 numpy==2.4.6

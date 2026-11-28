@@ -7,15 +7,13 @@ services:
       dockerfile: docker/backend.Dockerfile
     env_file:
       - path: .env
-        required: false # без ключа работает режим «только поиск»
+        required: false
     volumes:
       - ./data:/app/data:ro
       - ./results:/app/results:ro
-      # HF_CACHE=$HOME/.cache/huggingface переиспользует уже скачанные модели
       - ${HF_CACHE:-hf-cache}:/cache/huggingface
       - chroma:/app/chroma_db
     healthcheck:
-      # healthy только когда модели загружены и индексы построены
       test:
         - CMD
         - python
@@ -35,7 +33,7 @@ services:
     ports:
       - "127.0.0.1:${WEB_PORT:-3000}:80"
     depends_on:
-      - backend # интерфейс открывается сразу и показывает ход загрузки
+      - backend
     restart: unless-stopped
 
 volumes:

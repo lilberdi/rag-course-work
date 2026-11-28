@@ -3,7 +3,6 @@ import { request } from './api.js'
 import Demo from './Demo.jsx'
 import Metrics from './Metrics.jsx'
 
-/** Опрашивает бэкенд, пока он не загрузит модели. */
 function useHealth() {
   const [health, setHealth] = useState({ status: 'loading', message: 'Подключение к бэкенду…' })
 
@@ -58,7 +57,6 @@ export default function App() {
         ))}
       </nav>
 
-      {/* Демо не размонтируется, чтобы ответы не пропадали при смене вкладки */}
       <div hidden={tab !== 'demo'}>
         <Demo health={health} />
       </div>

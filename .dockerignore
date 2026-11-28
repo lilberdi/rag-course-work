@@ -1,4 +1,3 @@
-# В контекст сборки попадает только то, что нужно образам (и никогда .env).
 *
 !requirements.txt
 !requirements-web.txt
