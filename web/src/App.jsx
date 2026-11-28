@@ -37,37 +37,47 @@ export default function App() {
   const health = useHealth()
 
   return (
-    <div className="page">
-      <header>
-        <div>
-          <h1>RAG-поиск по технической документации</h1>
-          <p className="muted">Сравнение Naive RAG и Advanced RAG на документации FastAPI</p>
+    <>
+      <div className="topbar">
+        <div className="page topbar-inner">
+          <div>
+            <h1>RAG-поиск по технической документации</h1>
+            <p>Сравнение Naive RAG и Advanced RAG на документации FastAPI</p>
+          </div>
+          <span className={`status ${health.status}`} role="status">
+            {health.status === 'ready' ? `Модели готовы (${health.device})` : health.message}
+          </span>
         </div>
-        <span className={`status ${health.status}`}>
-          <i />
-          {health.status === 'ready' ? `Модели готовы · ${health.device}` : health.message}
-        </span>
-      </header>
-
-      <nav>
-        {Object.entries(TABS).map(([key, title]) => (
-          <button key={key} className={tab === key ? 'active' : ''} onClick={() => setTab(key)}>
-            {title}
-          </button>
-        ))}
-      </nav>
-
-      <div hidden={tab !== 'demo'}>
-        <Demo health={health} />
+        <nav className="page">
+          {Object.entries(TABS).map(([key, title]) => (
+            <button key={key} className={tab === key ? 'active' : ''} onClick={() => setTab(key)}>
+              {title}
+            </button>
+          ))}
+        </nav>
       </div>
-      {tab === 'metrics' && <Metrics />}
 
-      {health.models && (
-        <footer className="muted">
-          Bi-encoder: {health.models.embedding} · Cross-encoder: {health.models.reranker} · LLM:{' '}
-          {health.models.generator}
-        </footer>
-      )}
-    </div>
+      <div className="page content">
+        <div hidden={tab !== 'demo'}>
+          <Demo health={health} />
+        </div>
+        {tab === 'metrics' && <Metrics />}
+
+        {health.models && (
+          <footer>
+            {[
+              ['Bi-encoder', health.models.embedding],
+              ['Cross-encoder', health.models.reranker],
+              ['LLM', health.models.generator],
+            ].map(([name, model]) => (
+              <dl key={name}>
+                <dt>{name}</dt>
+                <dd>{model}</dd>
+              </dl>
+            ))}
+          </footer>
+        )}
+      </div>
+    </>
   )
 }

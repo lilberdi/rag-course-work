@@ -19,6 +19,10 @@ const LATENCY = {
 
 const signed = (value) => `${value >= 0 ? '+' : ''}${value.toFixed(3)}`
 
+function Value({ value, best, digits = 3 }) {
+  return <td className={best ? 'num best' : 'num'}>{value.toFixed(digits)}</td>
+}
+
 function Difference({ stats }) {
   if (!stats) return <td className="muted">—</td>
   const [low, high] = stats.ci95
@@ -42,8 +46,8 @@ export default function Metrics() {
     request('/api/metrics').then(setMetrics).catch((e) => setError(e.message))
   }, [])
 
-  if (error) return <p className="card error">{error}</p>
-  if (!metrics) return <p className="card loading">Загружаю метрики…</p>
+  if (error) return <p className="panel error">{error}</p>
+  if (!metrics) return <p className="panel loading">Загружаю метрики…</p>
 
   const { data, plots, file, retrieval_only: retrievalOnly } = metrics
   const { A, B } = data.summary
@@ -59,12 +63,21 @@ export default function Metrics() {
         </p>
       )}
 
-      <section className="card">
+      <section className="panel">
         <h2>Сводная таблица</h2>
-        <p className="muted">
-          {file} · вопросов: {data.meta.n_questions} · {data.meta.date} · устройство замера:{' '}
-          {data.meta.device}
-        </p>
+        <dl className="meta">
+          {[
+            ['Файл', file],
+            ['Вопросов', data.meta.n_questions],
+            ['Дата прогона', new Date(data.meta.date).toLocaleDateString('ru-RU')],
+            ['Устройство замера', data.meta.device],
+          ].map(([name, value]) => (
+            <div key={name}>
+              <dt>{name}</dt>
+              <dd>{value}</dd>
+            </div>
+          ))}
+        </dl>
         <div className="table-wrap">
           <table>
             <thead>
@@ -81,8 +94,8 @@ export default function Metrics() {
                 .map(([key, title]) => (
                   <tr key={key}>
                     <td>{title}</td>
-                    <td className="num">{A[key].toFixed(3)}</td>
-                    <td className="num">{B[key].toFixed(3)}</td>
+                    <Value value={A[key]} best={A[key] > B[key]} />
+                    <Value value={B[key]} best={B[key] > A[key]} />
                     <Difference stats={significance[key]} />
                   </tr>
                 ))}
@@ -91,8 +104,8 @@ export default function Metrics() {
                 .map(([key, title]) => (
                   <tr key={key}>
                     <td>{title}</td>
-                    <td className="num">{A[key].mean.toFixed(2)}</td>
-                    <td className="num">{B[key].mean.toFixed(2)}</td>
+                    <Value value={A[key].mean} digits={2} best={A[key].mean < B[key].mean} />
+                    <Value value={B[key].mean} digits={2} best={B[key].mean < A[key].mean} />
                     <td className="muted">—</td>
                   </tr>
                 ))}
@@ -102,7 +115,7 @@ export default function Metrics() {
       </section>
 
       {Object.entries(plots).map(([key, url]) => (
-        <figure className="card" key={key}>
+        <figure className="panel" key={key}>
           <figcaption>
             {key === 'comparison' ? 'Сравнение пайплайнов' : 'Абляция поиска'}
           </figcaption>

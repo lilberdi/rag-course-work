@@ -3,10 +3,10 @@ import { request } from './api.js'
 import PipelineColumn from './PipelineColumn.jsx'
 
 const PIPELINES = [
-  { key: 'A', title: 'Pipeline A · Naive RAG', steps: ['Чанки по символам', 'Векторный поиск'] },
+  { key: 'A', title: 'Naive RAG', steps: ['Чанки по символам', 'Векторный поиск'] },
   {
     key: 'B',
-    title: 'Pipeline B · Advanced RAG',
+    title: 'Advanced RAG',
     steps: ['Чанки по заголовкам', 'BM25 + вектор (RRF)', 'Cross-encoder'],
   },
 ]
@@ -48,31 +48,42 @@ export default function Demo({ health }) {
   return (
     <main>
       <form
-        className="card ask"
+        className="ask"
         onSubmit={(event) => {
           event.preventDefault()
           ask(question)
         }}
       >
+        <label className="field-label" htmlFor="question">
+          Вопрос по документации
+        </label>
         <div className="ask-row">
           <input
+            id="question"
             value={question}
             onChange={(event) => setQuestion(event.target.value)}
-            placeholder="Задайте вопрос по документации (лучше на английском)"
+            placeholder="Лучше на английском, как и сама документация"
             maxLength={500}
-            aria-label="Вопрос"
           />
           <button className="primary" disabled={!ready || busy || question.trim().length < 3}>
             {busy ? 'Ищу…' : 'Спросить'}
           </button>
         </div>
-        <div className="examples">
-          {examples.map((example) => (
-            <button type="button" key={example} disabled={busy} onClick={() => ask(example)}>
-              {example}
-            </button>
-          ))}
-        </div>
+        {examples.length > 0 && (
+          <div className="examples">
+            <span className="examples-title">Примеры</span>
+            <ol>
+              {examples.map((example, index) => (
+                <li key={example}>
+                  <button type="button" disabled={busy} onClick={() => ask(example)}>
+                    <span className="example-number">{index + 1}</span>
+                    {example}
+                  </button>
+                </li>
+              ))}
+            </ol>
+          </div>
+        )}
         <label className="toggle">
           <input
             type="checkbox"
@@ -85,7 +96,7 @@ export default function Demo({ health }) {
         </label>
       </form>
 
-      {asked && <p className="asked">«{asked}»</p>}
+      {asked && <p className="asked">{asked}</p>}
 
       <div className="columns">
         {PIPELINES.map((pipeline) => (

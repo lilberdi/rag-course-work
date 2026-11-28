@@ -2,8 +2,8 @@ import ReactMarkdown from 'react-markdown'
 import { seconds } from './api.js'
 
 const SCORES = {
-  cosine: { label: 'косинусная близость', short: 'cos' },
-  rerank: { label: 'оценка cross-encoder', short: 'rerank' },
+  cosine: { label: 'косинусная близость' },
+  rerank: { label: 'оценка cross-encoder' },
 }
 
 function Chunk({ chunk, score }) {
@@ -17,7 +17,7 @@ function Chunk({ chunk, score }) {
           {chunk.section && <small>{chunk.section}</small>}
         </span>
         <span className="score" title={score.label}>
-          {score.short} {chunk.score == null ? '—' : chunk.score.toFixed(3)}
+          {chunk.score == null ? '—' : chunk.score.toFixed(3)}
           <span className="score-bar">
             <span style={{ width: `${width}%` }} />
           </span>
@@ -48,15 +48,16 @@ function Result({ data }) {
       {data.answer != null && (
         <div className="answer">
           <ReactMarkdown>{data.answer}</ReactMarkdown>
-          <p className="muted tokens">
-            Токены: {data.prompt_tokens} вход · {data.completion_tokens} выход
+          <p className="tokens">
+            Токенов на входе: {data.prompt_tokens}, на выходе: {data.completion_tokens}
           </p>
         </div>
       )}
 
-      <h3>
-        Найденные фрагменты <span className="muted">· скор: {score.label}</span>
-      </h3>
+      <div className="chunks-head">
+        <h3>Найденные фрагменты</h3>
+        <span>{score.label}</span>
+      </div>
       {data.chunks.map((chunk) => (
         <Chunk key={chunk.id} chunk={chunk} score={score} />
       ))}
@@ -66,14 +67,17 @@ function Result({ data }) {
 
 export default function PipelineColumn({ pipeline, state }) {
   return (
-    <section className={`card column column-${pipeline.key}`}>
-      <h2>{pipeline.title}</h2>
+    <section className={`panel column column-${pipeline.key}`}>
+      <h2>
+        <span className="letter">{pipeline.key}</span>
+        {pipeline.title}
+      </h2>
       <ol className="steps">
         {pipeline.steps.map((step) => (
           <li key={step}>{step}</li>
         ))}
       </ol>
-      {!state && <p className="muted">Ответ появится здесь.</p>}
+      {!state && <p className="empty">Здесь появится ответ.</p>}
       {state?.loading && (
         <p className="loading" role="status">
           Обрабатываю запрос…
