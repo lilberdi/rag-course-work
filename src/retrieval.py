@@ -1,4 +1,3 @@
-"""Поиск: векторный (ChromaDB), BM25, объединение RRF и реранкинг."""
 import hashlib
 import re
 
@@ -18,7 +17,6 @@ class DenseIndex:
         client = chromadb.PersistentClient(
             path=str(ROOT / "chroma_db"), settings=Settings(anonymized_telemetry=False)
         )
-        # Хеш корпуса и модели в имени: изменились данные — индекс строится заново.
         digest = hashlib.sha256(EMBEDDING_MODEL.encode())
         for chunk in chunks:
             digest.update(f"{chunk.id}\0{chunk.text}\0".encode())
@@ -42,10 +40,6 @@ class DenseIndex:
 
 
 def tokenize(text: str) -> list[str]:
-    """Слова в нижнем регистре; идентификаторы сохраняются целиком и по частям.
-
-    "response_model" -> response_model, response, model
-    """
     tokens = []
     for word in re.findall(r"\w+", text.lower()):
         tokens.append(word)
@@ -55,8 +49,6 @@ def tokenize(text: str) -> list[str]:
 
 
 class BM25Index:
-    """Лексический поиск: находит точные имена функций и параметров."""
-
     def __init__(self, chunks: list[Chunk]):
         self.chunks = chunks
         self.bm25 = BM25Okapi([tokenize(chunk.text) for chunk in chunks])
@@ -68,7 +60,6 @@ class BM25Index:
 
 
 def reciprocal_rank_fusion(rankings: list[list[Chunk]], k: int = RRF_K) -> list[Chunk]:
-    """Объединяет выдачи по рангам: оценки BM25 и косинуса несопоставимы."""
     scores: dict[str, float] = {}
     chunks: dict[str, Chunk] = {}
     for ranking in rankings:

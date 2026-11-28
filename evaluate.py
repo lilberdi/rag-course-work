@@ -1,11 +1,3 @@
-"""Эксперимент: сравнение Naive RAG и Advanced RAG.
-
-    python evaluate.py                  # полный прогон (поиск + генерация + судья)
-    python evaluate.py --retrieval-only # только метрики поиска, без LLM
-
-Ответы и оценки кэшируются в results/cache.json: после остановки из-за лимита
-Groq повторный запуск продолжает с того же места.
-"""
 import argparse
 import hashlib
 import json
@@ -39,7 +31,7 @@ def load_cache() -> dict:
 def save_json(path, data) -> None:
     temp = path.with_suffix(".tmp")
     temp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    temp.replace(path)  # прерывание не оставит повреждённый файл
+    temp.replace(path)
 
 
 def latency_stats(values: list[float]) -> dict:
@@ -56,7 +48,6 @@ def mean_or_none(values: list) -> float | None:
 
 
 def bootstrap_difference(a: list, b: list, samples: int = 10_000) -> dict | None:
-    """Парный bootstrap: 95% доверительный интервал разности B − A."""
     diffs = np.array([y - x for x, y in zip(a, b) if x is not None and y is not None])
     if len(diffs) == 0:
         return None
@@ -69,7 +60,7 @@ def bootstrap_difference(a: list, b: list, samples: int = 10_000) -> dict | None
 def evaluate_retrieval(pipelines: dict, questions: list) -> dict:
     results = {}
     for name, pipeline in pipelines.items():
-        pipeline.retrieve("warm-up query")  # загрузка моделей не входит в latency
+        pipeline.retrieve("warm-up query")
         rows = []
         for item in questions:
             started = time.perf_counter()
@@ -88,7 +79,6 @@ def evaluate_retrieval(pipelines: dict, questions: list) -> dict:
 
 
 def run_end_to_end(pipelines: dict, questions: list) -> tuple[dict, bool]:
-    """Пайплайны чередуются по вопросам, чтобы неполный прогон оставался парным."""
     cache = load_cache()
     rows = {"A": {}, "B": {}}
     try:
@@ -150,7 +140,7 @@ def summarize(retrieval: dict, end_to_end: dict | None, ids: list[int]) -> dict:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description="Сравнение Naive RAG и Advanced RAG")
     parser.add_argument("--retrieval-only", action="store_true", help="без вызовов LLM")
     parser.add_argument("--limit", type=int, help="только первые N вопросов (отладка)")
     args = parser.parse_args()
@@ -165,7 +155,6 @@ def main() -> None:
     end_to_end, complete_run = None, True
     if not args.retrieval_only:
         end_to_end, complete_run = run_end_to_end(pipelines, questions)
-        # усредняем только вопросы, оценённые обоими пайплайнами
         ids = [i for i in ids if i in end_to_end["A"] and i in end_to_end["B"]]
         if not ids:
             raise SystemExit("Нет ни одного полностью оценённого вопроса.")

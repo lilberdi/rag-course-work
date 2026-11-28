@@ -1,11 +1,3 @@
-"""Две стратегии чанкинга.
-
-naive_chunks      — Pipeline A: рекурсивное разбиение по символам.
-structural_chunks — Pipeline B: разбиение по заголовкам Markdown с учётом блоков
-                    кода; к каждому фрагменту добавляется путь заголовков.
-PDF не содержит разметки заголовков, поэтому для него структурный чанкинг
-сводится к разбиению по абзацам.
-"""
 import re
 from dataclasses import dataclass
 
@@ -22,7 +14,7 @@ class Chunk:
     id: str
     source: str
     text: str
-    section: str = ""  # "H1 > H2 > H3" (только Pipeline B)
+    section: str = ""
 
 
 def _splitter(overlap: int = CHUNK_OVERLAP) -> RecursiveCharacterTextSplitter:
@@ -39,10 +31,6 @@ def naive_chunks(documents: list[Document]) -> list[Chunk]:
 
 
 def split_sections(text: str) -> list[tuple[str, str]]:
-    """Делит Markdown на пары (путь заголовков, тело раздела).
-
-    Строки "# ..." внутри блоков кода — это комментарии, а не заголовки.
-    """
     sections: list[tuple[str, str]] = []
     path: list[tuple[int, str]] = []
     body: list[str] = []
@@ -70,7 +58,6 @@ def split_sections(text: str) -> list[tuple[str, str]]:
 
 
 def split_blocks(text: str) -> list[str]:
-    """Делит тело раздела на неделимые блоки: абзацы и блоки кода целиком."""
     blocks: list[str] = []
     current: list[str] = []
     in_fence = False
@@ -92,7 +79,6 @@ def split_blocks(text: str) -> list[str]:
 
 
 def pack_blocks(blocks: list[str]) -> list[str]:
-    """Жадно объединяет соседние блоки одного раздела до CHUNK_SIZE."""
     pieces: list[str] = []
     for block in blocks:
         limit = MAX_CODE_BLOCK if block.lstrip().startswith("```") else CHUNK_SIZE
@@ -113,8 +99,6 @@ def structural_chunks(documents: list[Document]) -> list[Chunk]:
         index = 0
         for section, body in split_sections(doc.text):
             for text in pack_blocks(split_blocks(body)):
-                # Путь заголовков входит в текст: его видят эмбеддер, BM25,
-                # реранкер и LLM.
                 full = f"[{section}]\n{text}" if section else text
                 chunks.append(Chunk(f"{doc.source}#{index}", doc.source, full, section))
                 index += 1

@@ -1,4 +1,3 @@
-"""RAG-пайплайны: поиск фрагментов и генерация ответа по ним."""
 import time
 from dataclasses import dataclass
 
@@ -8,7 +7,6 @@ from src.llm import complete
 from src.loader import Document, load_documents
 from src.retrieval import BM25Index, DenseIndex, reciprocal_rank_fusion, rerank
 
-# Промпт одинаков для всех пайплайнов: сравнивается только поиск.
 SYSTEM_PROMPT = (
     "You answer questions about technical documentation. Use ONLY the provided "
     "context. If the context does not contain the answer, say that the "
@@ -78,19 +76,17 @@ class RAGPipeline:
 
 @dataclass(frozen=True)
 class PipelineConfig:
-    chunker: str  # "naive" | "structural"
+    chunker: str
     hybrid: bool
     use_reranker: bool
 
 
-# Порядок задаёт абляцию: каждая конфигурация добавляет один компонент.
 CONFIGS = {
     "A: naive": PipelineConfig("naive", hybrid=False, use_reranker=False),
     "+ structural": PipelineConfig("structural", hybrid=False, use_reranker=False),
     "+ hybrid": PipelineConfig("structural", hybrid=True, use_reranker=False),
     "B: + reranker": PipelineConfig("structural", hybrid=True, use_reranker=True),
 }
-# Два пайплайна, которые сравниваются целиком (с генерацией и судьёй).
 MAIN = {"A": "A: naive", "B": "B: + reranker"}
 
 CHUNKERS = {"naive": naive_chunks, "structural": structural_chunks}

@@ -1,4 +1,3 @@
-"""Загрузка корпуса: все .md и .pdf из data/ (включая подпапки)."""
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -9,7 +8,7 @@ from src.config import DATA_DIR
 
 @dataclass(frozen=True)
 class Document:
-    source: str  # имя файла
+    source: str
     text: str
 
 
@@ -20,7 +19,6 @@ def read_file(path: Path) -> str:
 
 
 def load_documents(data_dir: Path = DATA_DIR) -> list[Document]:
-    # sorted() даёт одинаковый порядок чанков при каждом запуске
     paths = sorted(p for p in data_dir.rglob("*") if p.suffix.lower() in {".md", ".pdf"})
     if not paths:
         raise FileNotFoundError(f"В {data_dir} нет .md или .pdf файлов")

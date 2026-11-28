@@ -1,4 +1,3 @@
-"""Клиент OpenAI-совместимого API (Groq) с учётом лимитов запросов."""
 import os
 import time
 from dataclasses import dataclass
@@ -8,19 +7,18 @@ import openai
 
 from src.config import LLM_BASE_URL, SEED
 
-# Если API просит ждать дольше, это дневной лимит: ждать бессмысленно.
 MAX_WAIT_SECONDS = 180
 MAX_ATTEMPTS = 8
 
 
 class DailyLimitError(RuntimeError):
-    """Лимит исчерпан надолго: прогон нужно продолжить позже."""
+    pass
 
 
 @dataclass(frozen=True)
 class LLMResponse:
     text: str
-    latency: float  # только успешный запрос, без пауз из-за лимитов
+    latency: float
     prompt_tokens: int
     completion_tokens: int
 
@@ -52,7 +50,6 @@ def complete(
     if json_mode:
         kwargs["response_format"] = {"type": "json_object"}
     if "gpt-oss" in model:
-        # reasoning-модель: короткое рассуждение экономит токены и время
         kwargs["reasoning_effort"] = "low"
 
     for attempt in range(1, MAX_ATTEMPTS + 1):
@@ -81,7 +78,6 @@ def complete(
             if text:
                 usage = response.usage
                 return LLMResponse(text, latency, usage.prompt_tokens, usage.completion_tokens)
-            # reasoning съел весь лимит токенов, ответа нет
             max_tokens = int(max_tokens * 1.5)
             wait = 1
         if attempt < MAX_ATTEMPTS:

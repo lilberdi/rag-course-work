@@ -1,13 +1,11 @@
-"""Графики результатов (PNG для курсовой)."""
 from pathlib import Path
 
 import matplotlib
 
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt  # noqa: E402
+import matplotlib.pyplot as plt
 
 SURFACE, INK, MUTED, GRID = "#fcfcfb", "#0b0b0b", "#52514e", "#e4e3df"
-# Проверенная пара (различима при дальтонизме): A — синий, B — оранжевый.
 COLORS = {"A": "#2a78d6", "B": "#eb6834"}
 LABELS = {"A": "A: Naive RAG", "B": "B: Advanced RAG"}
 
@@ -81,7 +79,6 @@ def plot_comparison(summary: dict, n_questions: int, path: Path) -> None:
 
 
 def plot_ablation(ablation: dict[str, dict], n_questions: int, path: Path) -> None:
-    """Вклад компонентов поиска: по одной панели на метрику, одна серия."""
     fig, axes = plt.subplots(1, len(RETRIEVAL_METRICS), figsize=(14, 4.5), sharey=True,
                              facecolor=SURFACE)
     names = list(ablation)

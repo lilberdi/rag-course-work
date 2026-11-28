@@ -1,4 +1,3 @@
-"""FastAPI-бэкенд:  uvicorn server.main:app --port 8000"""
 import json
 import logging
 import os
@@ -18,7 +17,6 @@ from server.service import RAGService
 
 log = logging.getLogger("rag")
 
-# Примеры берутся из контрольного набора (по id в eval/questions.json).
 EXAMPLE_IDS = (1, 8, 13, 20)
 PLOTS = {"comparison.png", "comparison_retrieval.png", "ablation.png"}
 
@@ -30,13 +28,11 @@ class AskRequest(BaseModel):
 
 
 def create_app(service: RAGService | None = None) -> FastAPI:
-    """В тестах передаётся готовый service, и модели не загружаются."""
     rag = service or RAGService()
 
     @asynccontextmanager
     async def lifespan(_: FastAPI):
         if service is None:
-            # API отвечает сразу, а интерфейс показывает ход загрузки.
             threading.Thread(target=rag.load, daemon=True).start()
         yield
 
@@ -62,7 +58,6 @@ def create_app(service: RAGService | None = None) -> FastAPI:
         by_id = {item["id"]: item["question"] for item in questions}
         return [by_id[i] for i in EXAMPLE_IDS if i in by_id]
 
-    # Обычный def: FastAPI выполняет его в пуле потоков и не блокирует сервер.
     @app.post("/api/ask")
     def ask(request: AskRequest) -> dict:
         if rag.status != "ready":
@@ -81,7 +76,6 @@ def create_app(service: RAGService | None = None) -> FastAPI:
 
     @app.get("/api/metrics")
     def metrics() -> dict:
-        """Итоговые метрики, а если полного прогона ещё нет — только поисковые."""
         for suffix in ("", "_retrieval"):
             path = config.RESULTS_DIR / f"metrics{suffix}.json"
             if not path.exists():

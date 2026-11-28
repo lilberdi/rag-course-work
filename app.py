@@ -1,4 +1,3 @@
-"""Демо для защиты:  streamlit run app.py"""
 import json
 
 import pandas as pd

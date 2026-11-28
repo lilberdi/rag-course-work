@@ -1,9 +1,3 @@
-"""Скачивает фиксированную версию документации FastAPI в data/fastapi/.
-
-Запуск: python src/download_docs.py
-Нужна только стандартная библиотека. Версия зафиксирована тегом релиза,
-поэтому корпус эксперимента воспроизводим.
-"""
 import html
 import re
 import urllib.request
@@ -37,7 +31,6 @@ PAGES = [
     "deployment/docker.md",
 ]
 
-# {* ../../docs_src/app/main.py ln[1:5,8] hl[2] title["main.py"] *}
 INCLUDE_RE = re.compile(r"^\{\*\s*(?P<path>\S+)(?P<opts>.*?)\*\}\s*$")
 
 
@@ -48,7 +41,6 @@ def fetch(path: str) -> str:
 
 
 def select_lines(code: str, spec: str) -> str:
-    """Оставляет только строки из ln[...]; пропуски помечает комментарием."""
     lines = code.splitlines()
     chunks = []
     for part in spec.split(","):
@@ -87,10 +79,8 @@ def clean(markdown: str) -> str:
         elif not in_fence:
             if re.match(r"^\s*(?:<img |</?div\b[^>]*>\s*$)", line):
                 continue
-            # "## Title { #anchor }" -> "## Title"
             line = re.sub(r"^(#{1,6} .*?)\s*\{\s*#[\w-]+\s*\}\s*$", r"\1", line)
             line = re.sub(r"</?(?:dfn|abbr)\b[^>]*>", "", line)
-            # "/// note | Title" ... "///" -> обычный жирный подзаголовок
             block = re.match(r"^/{3,}\s*(\S+)?\s*(?:\|\s*(.*))?$", line)
             if block:
                 if block[1]:

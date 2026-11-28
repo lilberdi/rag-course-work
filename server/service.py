@@ -1,8 +1,3 @@
-"""Обёртка над готовыми пайплайнами для веб-интерфейса.
-
-Логика поиска и генерации не меняется: здесь только загрузка моделей и расчёт
-скоров найденных фрагментов для отображения (вне замеряемого времени).
-"""
 import threading
 import time
 
@@ -12,7 +7,6 @@ from src.loader import load_documents
 from src.models import embed, rerank_scores
 from src.pipeline import MAIN, RAGPipeline, build
 
-# Какие файлы нужны моделям: без ONNX и прочих лишних гигабайт.
 MODEL_FILES = {
     EMBEDDING_MODEL: ["*.json", "*.model", "pytorch_model.bin", "1_Pooling/*"],
     RERANKER_MODEL: ["*.json", "*.model", "model.safetensors"],
@@ -26,16 +20,11 @@ def download_models() -> None:
         try:
             snapshot_download(repo, allow_patterns=patterns, ignore_patterns=["onnx/*"],
                               local_files_only=True)
-        except Exception:  # в кэше нет: скачиваем
+        except Exception:
             snapshot_download(repo, allow_patterns=patterns, ignore_patterns=["onnx/*"])
 
 
 def chunk_scores(pipeline: RAGPipeline, question: str, chunks: list[Chunk]) -> list[float | None]:
-    """Скор, по которому упорядочена выдача пайплайна.
-
-    С реранкером — оценка cross-encoder (0..1), без него — косинусная близость.
-    Это разные шкалы, сравнивать их между пайплайнами нельзя.
-    """
     if pipeline.use_reranker:
         return rerank_scores(question, [chunk.text for chunk in chunks])
     found = pipeline.dense.collection.query(
@@ -52,7 +41,6 @@ class RAGService:
         self.pipelines: dict[str, RAGPipeline] = {}
         self.status = "loading"
         self.message = "Загрузка моделей…"
-        # Модели общие и не рассчитаны на параллельные вызовы.
         self.lock = threading.Lock()
 
     def load(self) -> None:
@@ -63,7 +51,7 @@ class RAGService:
             documents = load_documents()
             for label, name in MAIN.items():
                 pipeline = build(name, documents)
-                pipeline.retrieve("warm-up")  # первая загрузка моделей в память
+                pipeline.retrieve("warm-up")
                 self.pipelines[label] = pipeline
             self.status, self.message = "ready", "Готово"
         except Exception as error:

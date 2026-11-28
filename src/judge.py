@@ -1,15 +1,3 @@
-"""LLM-as-a-Judge: четыре метрики в духе RAGAS.
-
-Судья выносит бинарные вердикты по отдельным элементам, а оценку считает код.
-Такая оценка стабильнее и объяснимее, чем просьба «поставь балл от 0 до 1».
-
-Context Precision — Average Precision по вердиктам «фрагмент полезен».
-Context Recall    — доля утверждений эталона, подтверждаемых контекстом.
-Faithfulness      — доля утверждений ответа, подтверждаемых контекстом.
-Answer Relevance  — оценка 0..4 соответствия ответа вопросу, делённая на 4.
-                    (В RAGAS эта метрика считается через эмбеддинги
-                    сгенерированных вопросов; здесь используется упрощение.)
-"""
 import json
 
 from src.chunking import Chunk
@@ -90,7 +78,6 @@ def judge(question: str, ground_truth: str, answer: str, chunks: list[Chunk]) ->
         assert 0 <= int(data["relevance"]) <= 4
         supported_share(data["answer_claims"])
 
-    # Два отдельных вызова: эталон не виден при проверке faithfulness.
     retrieved = _ask(
         CONTEXT_PROMPT.format(
             question=question, ground_truth=ground_truth, context=context, n=len(chunks)
@@ -103,7 +90,6 @@ def judge(question: str, ground_truth: str, answer: str, chunks: list[Chunk]) ->
     return {
         "context_precision": average_precision(retrieved["chunk_relevant"]),
         "context_recall": supported_share(retrieved["reference_claims"]),
-        # None (отказ отвечать) не участвует в среднем faithfulness
         "faithfulness": supported_share(generated["answer_claims"]),
         "answer_relevance": int(generated["relevance"]) / 4,
         "verdicts": {**retrieved, **generated},
