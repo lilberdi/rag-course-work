@@ -1,0 +1,3074 @@
+{
+  "retrieval": {
+    "A: naive": [
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 1,
+        "latency": 0.03024354111403227,
+        "context_chars": 4175,
+        "chunk_ids": [
+          "tutorial__path-params.md#4",
+          "tutorial__bigger-applications.md#9",
+          "tutorial__bigger-applications.md#3",
+          "async.md#23",
+          "tutorial__bigger-applications.md#10"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 2,
+        "latency": 0.02836783416569233,
+        "context_chars": 4864,
+        "chunk_ids": [
+          "tutorial__path-params.md#11",
+          "tutorial__path-params.md#10",
+          "tutorial__path-params.md#12",
+          "tutorial__bigger-applications.md#0",
+          "tutorial__path-params.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "evidence_recall": 1.0,
+        "id": 3,
+        "latency": 0.028105624951422215,
+        "context_chars": 4533,
+        "chunk_ids": [
+          "tutorial__query-params-str-validations.md#13",
+          "tutorial__query-params.md#2",
+          "tutorial__query-params.md#4",
+          "tutorial__query-params.md#3",
+          "tutorial__query-params.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 4,
+        "latency": 0.027408665977418423,
+        "context_chars": 5137,
+        "chunk_ids": [
+          "tutorial__query-params-str-validations.md#19",
+          "tutorial__query-params-str-validations.md#18",
+          "tutorial__query-params.md#0",
+          "tutorial__query-params-str-validations.md#6",
+          "tutorial__query-params-str-validations.md#13"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 5,
+        "latency": 0.02820483408868313,
+        "context_chars": 4851,
+        "chunk_ids": [
+          "tutorial__response-model.md#4",
+          "tutorial__response-model.md#0",
+          "tutorial__response-model.md#1",
+          "tutorial__response-model.md#10",
+          "tutorial__response-model.md#16"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 6,
+        "latency": 0.029915957944467664,
+        "context_chars": 4674,
+        "chunk_ids": [
+          "tutorial__handling-errors.md#2",
+          "tutorial__first-steps.md#9",
+          "tutorial__dependencies__dependencies-with-yield.md#11",
+          "async.md#23",
+          "tutorial__handling-errors.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 7,
+        "latency": 0.029161666054278612,
+        "context_chars": 4751,
+        "chunk_ids": [
+          "tutorial__handling-errors.md#7",
+          "tutorial__handling-errors.md#8",
+          "tutorial__handling-errors.md#5",
+          "tutorial__dependencies__dependencies-with-yield.md#7",
+          "tutorial__handling-errors.md#4"
+        ]
+      },
+      {
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "evidence_recall": 0.0,
+        "id": 8,
+        "latency": 0.028217417187988758,
+        "context_chars": 4806,
+        "chunk_ids": [
+          "tutorial__dependencies__dependencies-with-yield.md#3",
+          "tutorial__dependencies__dependencies-with-yield.md#2",
+          "tutorial__dependencies__dependencies-with-yield.md#1",
+          "tutorial__dependencies__dependencies-with-yield.md#4",
+          "tutorial__dependencies__dependencies-with-yield.md#15"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 9,
+        "latency": 0.02730895788408816,
+        "context_chars": 4305,
+        "chunk_ids": [
+          "tutorial__dependencies__dependencies-with-yield.md#9",
+          "tutorial__dependencies__dependencies-with-yield.md#5",
+          "tutorial__dependencies__dependencies-with-yield.md#2",
+          "tutorial__dependencies__dependencies-with-yield.md#0",
+          "tutorial__dependencies__dependencies-with-yield.md#15"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 10,
+        "latency": 0.02697400003671646,
+        "context_chars": 4836,
+        "chunk_ids": [
+          "tutorial__security__oauth2-jwt.md#0",
+          "tutorial__security__oauth2-jwt.md#28",
+          "tutorial__security__oauth2-jwt.md#29",
+          "tutorial__security__oauth2-jwt.md#1",
+          "tutorial__security__oauth2-jwt.md#11"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.7737056144690833,
+        "evidence_recall": 1.0,
+        "id": 11,
+        "latency": 0.028858749894425273,
+        "context_chars": 4978,
+        "chunk_ids": [
+          "tutorial__security__oauth2-jwt.md#30",
+          "tutorial__security__oauth2-jwt.md#3",
+          "tutorial__security__oauth2-jwt.md#0",
+          "tutorial__security__oauth2-jwt.md#29",
+          "tutorial__security__oauth2-jwt.md#2"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 12,
+        "latency": 0.027650415897369385,
+        "context_chars": 4443,
+        "chunk_ids": [
+          "tutorial__middleware.md#4",
+          "tutorial__middleware.md#0",
+          "tutorial__middleware.md#1",
+          "tutorial__middleware.md#3",
+          "tutorial__cors.md#6"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "evidence_recall": 1.0,
+        "id": 13,
+        "latency": 0.02718849992379546,
+        "context_chars": 4948,
+        "chunk_ids": [
+          "tutorial__cors.md#4",
+          "tutorial__cors.md#5",
+          "tutorial__cors.md#2",
+          "tutorial__cors.md#0",
+          "tutorial__cors.md#1"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 14,
+        "latency": 0.0267961248755455,
+        "context_chars": 3942,
+        "chunk_ids": [
+          "tutorial__cors.md#5",
+          "tutorial__cors.md#3",
+          "tutorial__cors.md#6",
+          "tutorial__cors.md#0",
+          "tutorial__cors.md#2"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 15,
+        "latency": 0.026747583178803325,
+        "context_chars": 4938,
+        "chunk_ids": [
+          "tutorial__sql-databases.md#4",
+          "tutorial__handling-errors.md#8",
+          "tutorial__handling-errors.md#10",
+          "tutorial__path-params.md#2",
+          "tutorial__testing.md#5"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 16,
+        "latency": 0.026426791911944747,
+        "context_chars": 4328,
+        "chunk_ids": [
+          "tutorial__background-tasks.md#6",
+          "tutorial__background-tasks.md#7",
+          "tutorial__background-tasks.md#0",
+          "tutorial__background-tasks.md#4",
+          "tutorial__background-tasks.md#2"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "evidence_recall": 1.0,
+        "id": 17,
+        "latency": 0.028054082999005914,
+        "context_chars": 4763,
+        "chunk_ids": [
+          "tutorial__dependencies.md#8",
+          "async.md#19",
+          "tutorial__testing.md#1",
+          "async.md#0",
+          "advanced__events.md#4"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 18,
+        "latency": 0.027309708995744586,
+        "context_chars": 4430,
+        "chunk_ids": [
+          "async.md#23",
+          "tutorial__dependencies.md#8",
+          "async.md#0",
+          "async.md#25",
+          "tutorial__first-steps.md#11"
+        ]
+      },
+      {
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "evidence_recall": 0.0,
+        "id": 19,
+        "latency": 0.027563042007386684,
+        "context_chars": 4926,
+        "chunk_ids": [
+          "deployment__docker.md#7",
+          "deployment__docker.md#14",
+          "deployment__docker.md#17",
+          "deployment__docker.md#12",
+          "tutorial__bigger-applications.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5,
+        "evidence_recall": 1.0,
+        "id": 20,
+        "latency": 0.02729245787486434,
+        "context_chars": 4831,
+        "chunk_ids": [
+          "deployment__docker.md#28",
+          "deployment__docker.md#20",
+          "deployment__docker.md#23",
+          "deployment__docker.md#22",
+          "deployment__docker.md#27"
+        ]
+      }
+    ],
+    "+ structural": [
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 1,
+        "latency": 0.02827829192392528,
+        "context_chars": 3224,
+        "chunk_ids": [
+          "tutorial__path-params.md#7",
+          "tutorial__bigger-applications.md#4",
+          "tutorial__path-params.md#8",
+          "tutorial__bigger-applications.md#10",
+          "tutorial__first-steps.md#18"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 2,
+        "latency": 0.02724787499755621,
+        "context_chars": 3195,
+        "chunk_ids": [
+          "tutorial__path-params.md#19",
+          "tutorial__path-params.md#17",
+          "tutorial__path-params.md#18",
+          "tutorial__path-params.md#0",
+          "tutorial__bigger-applications.md#10"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 3,
+        "latency": 0.027522291988134384,
+        "context_chars": 4578,
+        "chunk_ids": [
+          "tutorial__query-params.md#4",
+          "tutorial__query-params-str-validations.md#16",
+          "tutorial__query-params.md#5",
+          "tutorial__query-params-str-validations.md#7",
+          "tutorial__query-params.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 4,
+        "latency": 0.027074707904830575,
+        "context_chars": 4967,
+        "chunk_ids": [
+          "tutorial__query-params-str-validations.md#24",
+          "tutorial__query-params-str-validations.md#15",
+          "tutorial__query-params-str-validations.md#6",
+          "tutorial__query-params.md#0",
+          "tutorial__query-params.md#7"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 5,
+        "latency": 0.02756349998526275,
+        "context_chars": 4304,
+        "chunk_ids": [
+          "tutorial__response-model.md#5",
+          "tutorial__response-model.md#4",
+          "tutorial__response-model.md#12",
+          "tutorial__response-model.md#0",
+          "tutorial__response-model.md#18"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 6,
+        "latency": 0.02743208291940391,
+        "context_chars": 4128,
+        "chunk_ids": [
+          "tutorial__handling-errors.md#3",
+          "tutorial__first-steps.md#19",
+          "tutorial__dependencies__dependencies-with-yield.md#14",
+          "async.md#30",
+          "tutorial__first-steps.md#22"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 7,
+        "latency": 0.027574250008910894,
+        "context_chars": 4161,
+        "chunk_ids": [
+          "tutorial__handling-errors.md#11",
+          "tutorial__handling-errors.md#21",
+          "tutorial__handling-errors.md#10",
+          "tutorial__handling-errors.md#12",
+          "tutorial__handling-errors.md#15"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 8,
+        "latency": 0.028370416956022382,
+        "context_chars": 4378,
+        "chunk_ids": [
+          "tutorial__dependencies__dependencies-with-yield.md#15",
+          "tutorial__dependencies__dependencies-with-yield.md#6",
+          "tutorial__dependencies__dependencies-with-yield.md#16",
+          "tutorial__dependencies__dependencies-with-yield.md#2",
+          "tutorial__dependencies__dependencies-with-yield.md#4"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "evidence_recall": 1.0,
+        "id": 9,
+        "latency": 0.028628375148400664,
+        "context_chars": 4470,
+        "chunk_ids": [
+          "tutorial__dependencies__dependencies-with-yield.md#6",
+          "tutorial__dependencies__dependencies-with-yield.md#10",
+          "tutorial__dependencies__dependencies-with-yield.md#8",
+          "tutorial__dependencies__dependencies-with-yield.md#14",
+          "tutorial__dependencies__dependencies-with-yield.md#2"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 10,
+        "latency": 0.029383999994024634,
+        "context_chars": 3283,
+        "chunk_ids": [
+          "tutorial__security__oauth2-jwt.md#1",
+          "tutorial__security__oauth2-jwt.md#2",
+          "tutorial__security__oauth2-jwt.md#0",
+          "tutorial__security__oauth2-jwt.md#37",
+          "tutorial__security__oauth2-jwt.md#36"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 11,
+        "latency": 0.02731654094532132,
+        "context_chars": 4353,
+        "chunk_ids": [
+          "tutorial__security__oauth2-jwt.md#6",
+          "tutorial__security__oauth2-jwt.md#39",
+          "tutorial__security__oauth2-jwt.md#7",
+          "tutorial__security__oauth2-jwt.md#0",
+          "tutorial__security__oauth2-jwt.md#15"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 12,
+        "latency": 0.028960667084902525,
+        "context_chars": 4109,
+        "chunk_ids": [
+          "tutorial__middleware.md#4",
+          "tutorial__middleware.md#0",
+          "tutorial__middleware.md#1",
+          "tutorial__middleware.md#3",
+          "tutorial__cors.md#9"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "evidence_recall": 1.0,
+        "id": 13,
+        "latency": 0.028780166991055012,
+        "context_chars": 3609,
+        "chunk_ids": [
+          "tutorial__cors.md#6",
+          "tutorial__cors.md#7",
+          "tutorial__cors.md#3",
+          "tutorial__cors.md#4",
+          "tutorial__cors.md#5"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 14,
+        "latency": 0.03006741590797901,
+        "context_chars": 2807,
+        "chunk_ids": [
+          "tutorial__cors.md#7",
+          "tutorial__cors.md#8",
+          "tutorial__cors.md#5",
+          "tutorial__cors.md#4",
+          "tutorial__cors.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 15,
+        "latency": 0.02907887496985495,
+        "context_chars": 4541,
+        "chunk_ids": [
+          "tutorial__sql-databases.md#6",
+          "tutorial__handling-errors.md#12",
+          "tutorial__handling-errors.md#15",
+          "tutorial__handling-errors.md#21",
+          "tutorial__query-params.md#5"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 16,
+        "latency": 0.02750824997201562,
+        "context_chars": 3143,
+        "chunk_ids": [
+          "tutorial__background-tasks.md#8",
+          "tutorial__background-tasks.md#7",
+          "tutorial__background-tasks.md#0",
+          "tutorial__background-tasks.md#4",
+          "tutorial__background-tasks.md#9"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "evidence_recall": 1.0,
+        "id": 17,
+        "latency": 0.02888408279977739,
+        "context_chars": 4124,
+        "chunk_ids": [
+          "tutorial__testing.md#2",
+          "tutorial__testing.md#1",
+          "tutorial__dependencies.md#10",
+          "async.md#30",
+          "async.md#33"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 18,
+        "latency": 0.02782650012522936,
+        "context_chars": 3988,
+        "chunk_ids": [
+          "async.md#30",
+          "async.md#2",
+          "tutorial__dependencies.md#10",
+          "tutorial__first-steps.md#22",
+          "async.md#33"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.2,
+        "ndcg": 0.38685280723454163,
+        "evidence_recall": 1.0,
+        "id": 19,
+        "latency": 0.027354749850928783,
+        "context_chars": 4210,
+        "chunk_ids": [
+          "deployment__docker.md#24",
+          "deployment__docker.md#17",
+          "deployment__docker.md#16",
+          "deployment__docker.md#14",
+          "deployment__docker.md#10"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "evidence_recall": 1.0,
+        "id": 20,
+        "latency": 0.027027958072721958,
+        "context_chars": 4642,
+        "chunk_ids": [
+          "deployment__docker.md#28",
+          "deployment__docker.md#32",
+          "deployment__docker.md#33",
+          "deployment__docker.md#30",
+          "deployment__docker.md#36"
+        ]
+      }
+    ],
+    "+ hybrid": [
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 1,
+        "latency": 0.02864933293312788,
+        "context_chars": 3873,
+        "chunk_ids": [
+          "tutorial__path-params.md#7",
+          "tutorial__path-params.md#8",
+          "tutorial__bigger-applications.md#6",
+          "tutorial__query-params.md#6",
+          "tutorial__bigger-applications.md#8"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 2,
+        "latency": 0.028319499921053648,
+        "context_chars": 2870,
+        "chunk_ids": [
+          "tutorial__path-params.md#19",
+          "tutorial__path-params.md#17",
+          "tutorial__path-params.md#18",
+          "tutorial__bigger-applications.md#10",
+          "tutorial__path-params.md#9"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 3,
+        "latency": 0.028429417172446847,
+        "context_chars": 4545,
+        "chunk_ids": [
+          "tutorial__query-params.md#4",
+          "tutorial__query-params-str-validations.md#16",
+          "tutorial__query-params.md#5",
+          "tutorial__query-params-str-validations.md#17",
+          "tutorial__query-params-str-validations.md#7"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 4,
+        "latency": 0.028730791993439198,
+        "context_chars": 4863,
+        "chunk_ids": [
+          "tutorial__query-params-str-validations.md#24",
+          "tutorial__query-params-str-validations.md#7",
+          "tutorial__query-params-str-validations.md#23",
+          "tutorial__query-params.md#7",
+          "tutorial__query-params-str-validations.md#6"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 5,
+        "latency": 0.0289497091434896,
+        "context_chars": 4532,
+        "chunk_ids": [
+          "tutorial__response-model.md#5",
+          "tutorial__response-model.md#18",
+          "tutorial__response-model.md#4",
+          "tutorial__response-model.md#20",
+          "tutorial__response-model.md#21"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 6,
+        "latency": 0.028086083009839058,
+        "context_chars": 4070,
+        "chunk_ids": [
+          "tutorial__handling-errors.md#3",
+          "tutorial__dependencies__dependencies-with-yield.md#6",
+          "tutorial__first-steps.md#22",
+          "tutorial__dependencies__dependencies-with-yield.md#14",
+          "async.md#33"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 7,
+        "latency": 0.029479749966412783,
+        "context_chars": 3384,
+        "chunk_ids": [
+          "tutorial__handling-errors.md#11",
+          "tutorial__handling-errors.md#10",
+          "tutorial__handling-errors.md#21",
+          "tutorial__handling-errors.md#20",
+          "tutorial__handling-errors.md#12"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 8,
+        "latency": 0.028754832921549678,
+        "context_chars": 4290,
+        "chunk_ids": [
+          "tutorial__dependencies__dependencies-with-yield.md#15",
+          "tutorial__dependencies__dependencies-with-yield.md#16",
+          "tutorial__dependencies__dependencies-with-yield.md#14",
+          "tutorial__dependencies__dependencies-with-yield.md#4",
+          "tutorial__dependencies__dependencies-with-yield.md#2"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "evidence_recall": 1.0,
+        "id": 9,
+        "latency": 0.02912983321584761,
+        "context_chars": 4470,
+        "chunk_ids": [
+          "tutorial__dependencies__dependencies-with-yield.md#6",
+          "tutorial__dependencies__dependencies-with-yield.md#10",
+          "tutorial__dependencies__dependencies-with-yield.md#8",
+          "tutorial__dependencies__dependencies-with-yield.md#2",
+          "tutorial__dependencies__dependencies-with-yield.md#14"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 10,
+        "latency": 0.030411334009841084,
+        "context_chars": 4530,
+        "chunk_ids": [
+          "tutorial__security__oauth2-jwt.md#1",
+          "tutorial__security__oauth2-jwt.md#37",
+          "tutorial__security__oauth2-jwt.md#36",
+          "tutorial__security__oauth2-jwt.md#35",
+          "tutorial__security__oauth2-jwt.md#14"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.7737056144690833,
+        "evidence_recall": 1.0,
+        "id": 11,
+        "latency": 0.028380207950249314,
+        "context_chars": 3871,
+        "chunk_ids": [
+          "tutorial__security__oauth2-jwt.md#7",
+          "tutorial__security__oauth2-jwt.md#6",
+          "tutorial__security__oauth2-jwt.md#0",
+          "tutorial__security__oauth2-jwt.md#8",
+          "tutorial__security__oauth2-jwt.md#3"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 12,
+        "latency": 0.02911129198037088,
+        "context_chars": 3647,
+        "chunk_ids": [
+          "tutorial__middleware.md#4",
+          "tutorial__cors.md#10",
+          "advanced__events.md#1",
+          "tutorial__middleware.md#1",
+          "tutorial__middleware.md#5"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "evidence_recall": 1.0,
+        "id": 13,
+        "latency": 0.02884887484833598,
+        "context_chars": 3609,
+        "chunk_ids": [
+          "tutorial__cors.md#6",
+          "tutorial__cors.md#7",
+          "tutorial__cors.md#3",
+          "tutorial__cors.md#4",
+          "tutorial__cors.md#5"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 14,
+        "latency": 0.028313792077824473,
+        "context_chars": 2737,
+        "chunk_ids": [
+          "tutorial__cors.md#7",
+          "tutorial__cors.md#5",
+          "tutorial__cors.md#8",
+          "tutorial__cors.md#4",
+          "tutorial__cors.md#9"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 15,
+        "latency": 0.028905208921059966,
+        "context_chars": 5180,
+        "chunk_ids": [
+          "tutorial__sql-databases.md#6",
+          "tutorial__sql-databases.md#0",
+          "tutorial__query-params.md#0",
+          "tutorial__handling-errors.md#12",
+          "tutorial__handling-errors.md#15"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 16,
+        "latency": 0.02801683288998902,
+        "context_chars": 4077,
+        "chunk_ids": [
+          "tutorial__background-tasks.md#8",
+          "tutorial__background-tasks.md#7",
+          "tutorial__background-tasks.md#4",
+          "tutorial__background-tasks.md#1",
+          "tutorial__background-tasks.md#3"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 17,
+        "latency": 0.028817499987781048,
+        "context_chars": 4209,
+        "chunk_ids": [
+          "tutorial__testing.md#1",
+          "tutorial__testing.md#2",
+          "async.md#33",
+          "async.md#23",
+          "async.md#30"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 18,
+        "latency": 0.030234457924962044,
+        "context_chars": 4266,
+        "chunk_ids": [
+          "async.md#30",
+          "tutorial__first-steps.md#22",
+          "tutorial__dependencies.md#10",
+          "async.md#33",
+          "tutorial__path-params.md#7"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.25,
+        "ndcg": 0.43067655807339306,
+        "evidence_recall": 1.0,
+        "id": 19,
+        "latency": 0.028995374916121364,
+        "context_chars": 4773,
+        "chunk_ids": [
+          "deployment__docker.md#24",
+          "deployment__docker.md#16",
+          "deployment__docker.md#17",
+          "deployment__docker.md#10",
+          "deployment__docker.md#8"
+        ]
+      },
+      {
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0,
+        "evidence_recall": 0.0,
+        "id": 20,
+        "latency": 0.02983529190532863,
+        "context_chars": 4963,
+        "chunk_ids": [
+          "deployment__docker.md#28",
+          "deployment__docker.md#30",
+          "deployment__docker.md#36",
+          "deployment__docker.md#33",
+          "deployment__docker.md#41"
+        ]
+      }
+    ],
+    "B: + reranker": [
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 1,
+        "latency": 0.6756483339704573,
+        "context_chars": 4465,
+        "chunk_ids": [
+          "tutorial__path-params.md#7",
+          "tutorial__query-params.md#6",
+          "tutorial__dependencies.md#15",
+          "tutorial__bigger-applications.md#6",
+          "async.md#30"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 2,
+        "latency": 0.6054561669006944,
+        "context_chars": 3005,
+        "chunk_ids": [
+          "tutorial__path-params.md#19",
+          "tutorial__path-params.md#17",
+          "tutorial__path-params.md#11",
+          "tutorial__path-params.md#0",
+          "tutorial__path-params.md#18"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 3,
+        "latency": 0.6441251668147743,
+        "context_chars": 3844,
+        "chunk_ids": [
+          "tutorial__query-params.md#4",
+          "tutorial__query-params.md#5",
+          "tutorial__query-params.md#6",
+          "tutorial__query-params-str-validations.md#25",
+          "tutorial__query-params.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 4,
+        "latency": 0.6731282081454992,
+        "context_chars": 3840,
+        "chunk_ids": [
+          "tutorial__query-params-str-validations.md#24",
+          "tutorial__query-params-str-validations.md#7",
+          "tutorial__query-params-str-validations.md#5",
+          "tutorial__query-params-str-validations.md#18",
+          "tutorial__testing.md#11"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 5,
+        "latency": 0.6622295000124723,
+        "context_chars": 4458,
+        "chunk_ids": [
+          "tutorial__response-model.md#5",
+          "tutorial__response-model.md#0",
+          "tutorial__response-model.md#4",
+          "tutorial__response-model.md#3",
+          "tutorial__response-model.md#24"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 6,
+        "latency": 0.6169192499946803,
+        "context_chars": 4571,
+        "chunk_ids": [
+          "tutorial__handling-errors.md#3",
+          "tutorial__dependencies__dependencies-with-yield.md#14",
+          "tutorial__dependencies__dependencies-with-yield.md#6",
+          "tutorial__dependencies__dependencies-with-yield.md#10",
+          "tutorial__handling-errors.md#8"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 7,
+        "latency": 0.5603313338942826,
+        "context_chars": 4107,
+        "chunk_ids": [
+          "tutorial__handling-errors.md#11",
+          "tutorial__handling-errors.md#10",
+          "tutorial__handling-errors.md#21",
+          "tutorial__handling-errors.md#17",
+          "tutorial__handling-errors.md#12"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 8,
+        "latency": 0.5904247078578919,
+        "context_chars": 4276,
+        "chunk_ids": [
+          "tutorial__dependencies__dependencies-with-yield.md#15",
+          "tutorial__dependencies__dependencies-with-yield.md#16",
+          "tutorial__middleware.md#0",
+          "tutorial__dependencies__dependencies-with-yield.md#14",
+          "tutorial__dependencies__dependencies-with-yield.md#18"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 9,
+        "latency": 0.5983427080791444,
+        "context_chars": 4749,
+        "chunk_ids": [
+          "tutorial__dependencies__dependencies-with-yield.md#10",
+          "tutorial__dependencies__dependencies-with-yield.md#8",
+          "tutorial__dependencies__dependencies-with-yield.md#6",
+          "tutorial__dependencies__dependencies-with-yield.md#14",
+          "tutorial__dependencies__dependencies-with-yield.md#7"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 10,
+        "latency": 0.6494795000180602,
+        "context_chars": 3488,
+        "chunk_ids": [
+          "tutorial__security__oauth2-jwt.md#1",
+          "tutorial__security__oauth2-jwt.md#4",
+          "tutorial__security__oauth2-jwt.md#0",
+          "tutorial__security__oauth2-jwt.md#3",
+          "tutorial__security__oauth2-jwt.md#37"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 11,
+        "latency": 0.6624369169585407,
+        "context_chars": 5013,
+        "chunk_ids": [
+          "tutorial__security__oauth2-jwt.md#6",
+          "tutorial__security__oauth2-jwt.md#7",
+          "tutorial__security__oauth2-jwt.md#39",
+          "tutorial__security__oauth2-jwt.md#9",
+          "tutorial__security__oauth2-jwt.md#16"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 12,
+        "latency": 0.5651892498135567,
+        "context_chars": 2941,
+        "chunk_ids": [
+          "tutorial__middleware.md#4",
+          "tutorial__cors.md#8",
+          "tutorial__middleware.md#0",
+          "tutorial__cors.md#10",
+          "tutorial__cors.md#9"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 13,
+        "latency": 0.699476582929492,
+        "context_chars": 3609,
+        "chunk_ids": [
+          "tutorial__cors.md#7",
+          "tutorial__cors.md#6",
+          "tutorial__cors.md#4",
+          "tutorial__cors.md#3",
+          "tutorial__cors.md#5"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 14,
+        "latency": 0.665999666089192,
+        "context_chars": 3546,
+        "chunk_ids": [
+          "tutorial__cors.md#7",
+          "tutorial__cors.md#8",
+          "tutorial__cors.md#5",
+          "tutorial__cors.md#4",
+          "tutorial__cors.md#6"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 15,
+        "latency": 0.7873464170843363,
+        "context_chars": 3800,
+        "chunk_ids": [
+          "tutorial__sql-databases.md#6",
+          "tutorial__query-params.md#5",
+          "tutorial__query-params-str-validations.md#25",
+          "tutorial__query-params-str-validations.md#0",
+          "tutorial__sql-databases.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 16,
+        "latency": 0.5306987499352545,
+        "context_chars": 3509,
+        "chunk_ids": [
+          "tutorial__background-tasks.md#8",
+          "tutorial__background-tasks.md#7",
+          "tutorial__background-tasks.md#1",
+          "tutorial__background-tasks.md#0",
+          "tutorial__background-tasks.md#9"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 17,
+        "latency": 0.8421333748847246,
+        "context_chars": 4027,
+        "chunk_ids": [
+          "tutorial__testing.md#1",
+          "tutorial__testing.md#2",
+          "async.md#1",
+          "tutorial__dependencies.md#10",
+          "advanced__events.md#8"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "evidence_recall": 1.0,
+        "id": 18,
+        "latency": 0.6062778749037534,
+        "context_chars": 4232,
+        "chunk_ids": [
+          "async.md#30",
+          "async.md#1",
+          "tutorial__first-steps.md#22",
+          "tutorial__dependencies.md#10",
+          "async.md#33"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.25,
+        "ndcg": 0.43067655807339306,
+        "evidence_recall": 1.0,
+        "id": 19,
+        "latency": 0.5662000831216574,
+        "context_chars": 4924,
+        "chunk_ids": [
+          "deployment__docker.md#16",
+          "deployment__docker.md#24",
+          "deployment__docker.md#17",
+          "deployment__docker.md#10",
+          "deployment__docker.md#0"
+        ]
+      },
+      {
+        "hit_rate": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575,
+        "evidence_recall": 1.0,
+        "id": 20,
+        "latency": 0.5548992091789842,
+        "context_chars": 4524,
+        "chunk_ids": [
+          "deployment__docker.md#30",
+          "deployment__docker.md#32",
+          "deployment__docker.md#28",
+          "deployment__docker.md#33",
+          "deployment__docker.md#6"
+        ]
+      }
+    ]
+  },
+  "end_to_end": {
+    "A": {
+      "1": {
+        "answer": "Because FastAPI evaluates path operations in the order they are defined. If `/users/{user_id}` is declared before `/users/me`, the `{user_id}` pattern will also match the literal path `/users/me`, treating `\"me\"` as a `user_id` value. Declaring `/users/me` first ensures it is matched first, preventing the variable route from capturing that specific path.",
+        "retrieval_latency": 0.02773183397948742,
+        "generation_latency": 0.9639293330255896,
+        "latency": 0.991661167005077,
+        "prompt_tokens": 1135,
+        "completion_tokens": 96,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "Path operations are evaluated in order.",
+              "supported": 1
+            },
+            {
+              "claim": "If /users/{user_id} came first, it would also match /users/me and treat 'me' as the value of user_id.",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "FastAPI evaluates path operations in the order they are defined.",
+              "supported": 1
+            },
+            {
+              "claim": "If /users/{user_id} is declared before /users/me, the {user_id} pattern will also match the literal path /users/me, treating \"me\" as a user_id value.",
+              "supported": 1
+            },
+            {
+              "claim": "Declaring /users/me first ensures it is matched first, preventing the variable route from capturing that specific path.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "2": {
+        "answer": "Use the **`:path`** converter in the route path.  \nFor example:\n\n```python\n@app.get(\"/files/{file_path:path}\")\nasync def read_file(file_path: str):\n    return {\"file_path\": file_path}\n```\n\nThe `:path` suffix tells FastAPI (via Starlette) that the `file_path` parameter should match the entire remaining part of the URL, including any slashes. This allows the parameter to capture a full file path such as `home/johndoe/myfile.txt`.",
+        "retrieval_latency": 0.03128420817665756,
+        "generation_latency": 0.5450852909125388,
+        "latency": 0.5763694990891963,
+        "prompt_tokens": 1414,
+        "completion_tokens": 127,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "Declare it with the :path convertor",
+              "supported": 1
+            },
+            {
+              "claim": "Example syntax /files/{file_path:path}",
+              "supported": 1
+            },
+            {
+              "claim": "The parameter matches any path",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "Use the `:path` converter in the route path to capture a whole file path containing slashes",
+              "supported": 1
+            },
+            {
+              "claim": "Example: `@app.get(\"/files/{file_path:path}\")` with function `read_file(file_path: str)` returns the captured path",
+              "supported": 1
+            },
+            {
+              "claim": "The `:path` suffix tells FastAPI (via Starlette) that the parameter should match the entire remaining part of the URL, including any slashes",
+              "supported": 1
+            },
+            {
+              "claim": "This allows the parameter to capture a full file path such as `home/johndoe/myfile.txt`",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "3": {
+        "answer": "The following string values are interpreted as **False** for a boolean query parameter:\n\n- `\"0\"`\n- `\"false\"` (any case variation, e.g., `\"False\"`, `\"FALSE\"`)\n- `\"off\"` (any case variation)\n- `\"no\"` (any case variation)\n\nAny other value (including an empty value `?short=` or an unrecognized string like `?short=maybe`) will trigger a 422 validation error.",
+        "retrieval_latency": 0.032250416930764914,
+        "generation_latency": 0.4897509580478072,
+        "latency": 0.5220013749785721,
+        "prompt_tokens": 1356,
+        "completion_tokens": 133,
+        "context_precision": 0.3333333333333333,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "The string values \"0\", \"false\", \"off\", and \"no\" (including case variations) are converted to False for a bool query parameter.",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "The string values \"0\", \"false\" (any case variation), \"off\" (any case variation), and \"no\" (any case variation) are converted to False for a boolean query parameter",
+              "supported": 1
+            },
+            {
+              "claim": "Any other value, including an empty value or an unrecognized string, results in a 422 validation error",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "4": {
+        "answer": "You pass `deprecated=True` to `Query`.",
+        "retrieval_latency": 0.03131466708146036,
+        "generation_latency": 0.24596237484365702,
+        "latency": 0.2772770419251174,
+        "prompt_tokens": 1429,
+        "completion_tokens": 26,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "Pass deprecated=True to Query to mark a query parameter as deprecated in the docs.",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "You pass deprecated=True to Query to indicate a query parameter is deprecated in the docs.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "5": {
+        "answer": "FastAPI uses the `response_model` when both a return type annotation and a `response_model` are declared. The `response_model` takes priority.",
+        "retrieval_latency": 0.04596416698768735,
+        "generation_latency": 0.5146212500985712,
+        "latency": 0.5605854170862585,
+        "prompt_tokens": 1285,
+        "completion_tokens": 50,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "response_model takes priority over the return type annotation.",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "FastAPI uses the response_model when both a return type annotation and a response_model are declared, with response_model taking priority.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "6": {
+        "answer": "You should **raise** an `HTTPException`.  \nIf you raise it inside a utility function that is called by a path‑operation function, the exception propagates out of the utility, aborts the remaining code in the path‑operation, and FastAPI immediately sends the HTTP error response to the client.",
+        "retrieval_latency": 0.041581915924325585,
+        "generation_latency": 0.4675353339407593,
+        "latency": 0.5091172498650849,
+        "prompt_tokens": 1247,
+        "completion_tokens": 88,
+        "context_precision": 0.8333333333333333,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "You raise it, not return it.",
+              "supported": 1
+            },
+            {
+              "claim": "Raising it inside a utility function stops the rest of the path operation code from running and the HTTP error is sent to the client.",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "You should raise an HTTPException rather than return it",
+              "supported": 1
+            },
+            {
+              "claim": "If you raise an HTTPException inside a utility function called by a path operation, it aborts the rest of the path operation code and FastAPI immediately sends the HTTP error response to the client",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "7": {
+        "answer": "You override the **`RequestValidationError`** exception to customize how FastAPI handles invalid request data.",
+        "retrieval_latency": 0.0423229169100523,
+        "generation_latency": 0.24269779212772846,
+        "latency": 0.28502070903778076,
+        "prompt_tokens": 1200,
+        "completion_tokens": 39,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "The exception to override is RequestValidationError",
+              "supported": 1
+            },
+            {
+              "claim": "Use @app.exception_handler(RequestValidationError) to customize handling",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "You override the RequestValidationError exception to customize how FastAPI handles invalid request data.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "8": {
+        "answer": "A dependency that uses `yield` always executes its exit code **after** the response has been sent to the client.  \nFastAPI guarantees that the code after the `yield` runs only once the response is finished, so there is no way to make a `yield`‑based dependency close (or perform any cleanup) *before* the response is returned.  \n\nIf you need cleanup to happen before the response is sent, you must use a normal dependency that returns a value (no `yield`) or perform the cleanup in the path operation itself. Background tasks, on the other hand, run after the response as well.",
+        "retrieval_latency": 0.03802458290010691,
+        "generation_latency": 0.6286464999429882,
+        "latency": 0.6666710828430951,
+        "prompt_tokens": 1306,
+        "completion_tokens": 258,
+        "context_precision": 0.95,
+        "context_recall": 0.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "reference_claims": [
+            {
+              "claim": "Use Depends(scope=\"function\"): the dependency is closed after the path operation function returns but before the response is sent.",
+              "supported": 0
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "A dependency that uses `yield` always executes its exit code after the response has been sent to the client.",
+              "supported": 1
+            },
+            {
+              "claim": "There is no way to make a `yield`‑based dependency close or perform cleanup before the response is returned; you must use a normal dependency or handle cleanup in the path operation.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "9": {
+        "answer": "You should re‑raise the original exception (e.g., with a plain `raise`). This ensures the exception propagates instead of being swallowed.",
+        "retrieval_latency": 0.03413362498395145,
+        "generation_latency": 0.6304373750463128,
+        "latency": 0.6645710000302643,
+        "prompt_tokens": 1129,
+        "completion_tokens": 48,
+        "context_precision": 1.0,
+        "context_recall": 0.3333333333333333,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "You should re‑raise the original exception using raise",
+              "supported": 1
+            },
+            {
+              "claim": "If you do not re‑raise, the client gets a 500 error",
+              "supported": 0
+            },
+            {
+              "claim": "If you do not re‑raise, the server has no log of what happened",
+              "supported": 0
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "You should re‑raise the original exception (e.g., with a plain `raise`) if you catch an exception inside a dependency that uses `yield` and you do not raise another HTTPException",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "10": {
+        "answer": "No, a JWT token is **not encrypted** – it is only a signed string.  \nThe server trusts it by verifying the signature that was added when the token was created. If the signature matches the expected secret/key and algorithm, the server knows the token was issued by it and has not been tampered with.",
+        "retrieval_latency": 0.032833874924108386,
+        "generation_latency": 0.48302720789797604,
+        "latency": 0.5158610828220844,
+        "prompt_tokens": 1421,
+        "completion_tokens": 94,
+        "context_precision": 0.75,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "It is not encrypted, so anyone can read its contents",
+              "supported": 1
+            },
+            {
+              "claim": "but it is signed, so the server can verify that it issued the token and detect modifications",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "A JWT token is not encrypted – it is only a signed string.",
+              "supported": 1
+            },
+            {
+              "claim": "The server trusts a JWT token by verifying its signature that was added when the token was created.",
+              "supported": 1
+            },
+            {
+              "claim": "If the signature matches the expected secret/key and algorithm, the server knows the token was issued by it and has not been tampered with.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "11": {
+        "answer": "The tutorial recommends using the **`pwdlib`** library with the **Argon2** hashing algorithm.",
+        "retrieval_latency": 0.03201062511652708,
+        "generation_latency": 0.5861494580749422,
+        "latency": 0.6181600831914693,
+        "prompt_tokens": 1360,
+        "completion_tokens": 43,
+        "context_precision": 0.8666666666666667,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "reference_claims": [
+            {
+              "claim": "The pwdlib library is recommended",
+              "supported": 1
+            },
+            {
+              "claim": "The Argon2 algorithm is recommended",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "The tutorial recommends using the pwdlib library",
+              "supported": 1
+            },
+            {
+              "claim": "The tutorial recommends using the Argon2 hashing algorithm",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "12": {
+        "answer": "The outermost middleware runs first on an incoming request. In other words, the last middleware you add (the outermost layer) is the first one to process the request.",
+        "retrieval_latency": 0.03869866603054106,
+        "generation_latency": 0.3786096670664847,
+        "latency": 0.41730833309702575,
+        "prompt_tokens": 1158,
+        "completion_tokens": 82,
+        "context_precision": 0.75,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "The last added middleware is the outermost one",
+              "supported": 1
+            },
+            {
+              "claim": "The outermost middleware runs first on the request path",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "The outermost middleware runs first on an incoming request.",
+              "supported": 1
+            },
+            {
+              "claim": "The last middleware you add is the outermost layer.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "13": {
+        "answer": "No. If `allow_credentials` is set to `True`, `allow_origins`, `allow_methods`, and `allow_headers` cannot be set to `['*']`; they must be explicitly specified.",
+        "retrieval_latency": 0.032807332929223776,
+        "generation_latency": 0.576896833954379,
+        "latency": 0.6097041668836027,
+        "prompt_tokens": 1341,
+        "completion_tokens": 63,
+        "context_precision": 0.5,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "When allow_credentials is True, allow_origins, allow_methods and allow_headers cannot be ['*']; they must be specified explicitly.",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "If allow_credentials is set to True, allow_origins cannot be set to ['*']",
+              "supported": 1
+            },
+            {
+              "claim": "If allow_credentials is set to True, allow_methods cannot be set to ['*']",
+              "supported": 1
+            },
+            {
+              "claim": "If allow_credentials is set to True, allow_headers cannot be set to ['*']",
+              "supported": 1
+            },
+            {
+              "claim": "When allow_credentials is True, allow_origins, allow_methods, and allow_headers must be explicitly specified",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "14": {
+        "answer": "Browsers cache CORS responses for **600 seconds** by default when using `CORSMiddleware`.  \nThis duration is controlled by the `max_age` parameter.",
+        "retrieval_latency": 0.03750879201106727,
+        "generation_latency": 0.40953383315354586,
+        "latency": 0.4470426251646131,
+        "prompt_tokens": 1082,
+        "completion_tokens": 59,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "600 seconds by default",
+              "supported": 1
+            },
+            {
+              "claim": "controlled by max_age",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "Browsers cache CORS responses for 600 seconds by default when using CORSMiddleware.",
+              "supported": 1
+            },
+            {
+              "claim": "The duration is controlled by the max_age parameter.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "15": {
+        "answer": "`check_same_thread=False` is set so that the same SQLite database file can be accessed from multiple threads.  \nFastAPI may handle a single request using more than one thread (for example, when dependencies run concurrently). SQLite, by default, allows a connection to be used only in the thread that created it. Setting `check_same_thread` to `False` disables this restriction, letting FastAPI share the same database connection across threads while still using a single SQLModel session per request.",
+        "retrieval_latency": 0.032033208990469575,
+        "generation_latency": 0.48944595898501575,
+        "latency": 0.5214791679754853,
+        "prompt_tokens": 1328,
+        "completion_tokens": 116,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 0.6666666666666666,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "Setting check_same_thread to False lets FastAPI use the same SQLite database in different threads.",
+              "supported": 1
+            },
+            {
+              "claim": "A single request can use more than one thread (for example in dependencies).",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "check_same_thread=False is set so that the same SQLite database file can be accessed from multiple threads",
+              "supported": 1
+            },
+            {
+              "claim": "SQLite, by default, allows a connection to be used only in the thread that created it",
+              "supported": 0
+            },
+            {
+              "claim": "Setting check_same_thread to False disables this restriction, letting FastAPI share the same database connection across threads while still using a single SQLModel session per request",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "16": {
+        "answer": "Use Celery (or a similar external task queue) instead of FastAPI’s `BackgroundTasks` when:\n\n1. **Heavy or long‑running work** – The task takes a long time or is CPU‑intensive, and you don’t want to tie up the FastAPI worker process.\n2. **Multiple workers or servers** – You need the task to run in a separate process or on a different machine, possibly scaling horizontally.\n3. **Reliability and persistence** – You want the task to survive worker restarts, be retried on failure, and be monitored through a broker (RabbitMQ, Redis, etc.).\n4. **Shared state is not required** – The task does not need to access in‑memory variables or objects from the FastAPI app; it can operate independently.\n\nIf the background work is lightweight, short‑lived, and can safely run in the same process (e.g., sending an email, logging, simple data processing), `BackgroundTasks` is sufficient and simpler to use.",
+        "retrieval_latency": 0.039055125089362264,
+        "generation_latency": 0.4436135001014918,
+        "latency": 0.4826686251908541,
+        "prompt_tokens": 1107,
+        "completion_tokens": 225,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 0.8,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "Use Celery for heavy background computation that does not need to run in the same process",
+              "supported": 1
+            },
+            {
+              "claim": "BackgroundTasks is suitable for small tasks that need access to the same FastAPI app's objects",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "Use Celery when you have heavy or long‑running work that would tie up the FastAPI worker process",
+              "supported": 1
+            },
+            {
+              "claim": "Use Celery when you need to run background tasks in multiple processes or on multiple servers",
+              "supported": 1
+            },
+            {
+              "claim": "Use Celery for reliability and persistence features such as task retries and monitoring through a broker",
+              "supported": 0
+            },
+            {
+              "claim": "Use Celery when the task does not need to share in‑memory variables or objects from the FastAPI app",
+              "supported": 1
+            },
+            {
+              "claim": "BackgroundTasks is sufficient for lightweight, short‑lived tasks like sending an email or logging",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "17": {
+        "answer": "No. According to the documentation, test functions that use `TestClient` should be declared with a normal `def`, not `async def`. The calls to the client are synchronous, so you don’t need `await` in the test code.",
+        "retrieval_latency": 0.04629699978977442,
+        "generation_latency": 0.45879583386704326,
+        "latency": 0.5050928336568177,
+        "prompt_tokens": 1277,
+        "completion_tokens": 82,
+        "context_precision": 0.3333333333333333,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "Test functions that use TestClient should be declared as normal def functions, not async def",
+              "supported": 1
+            },
+            {
+              "claim": "Calls to the TestClient in these test functions do not use await",
+              "supported": 1
+            },
+            {
+              "claim": "This allows pytest to be used directly without complications",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "Test functions that use TestClient should be declared with a normal def, not async def.",
+              "supported": 1
+            },
+            {
+              "claim": "Calls to the TestClient in test functions are synchronous and do not require await.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "18": {
+        "answer": "When a path‑operation function is declared with a normal `def` instead of `async def`, FastAPI runs it in an external thread‑pool and then awaits the result. This means the function is executed in a separate thread rather than blocking the main event loop.",
+        "retrieval_latency": 0.04204466682858765,
+        "generation_latency": 0.25247954204678535,
+        "latency": 0.294524208875373,
+        "prompt_tokens": 1193,
+        "completion_tokens": 85,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "When declared with a normal def, the path operation function is run in an external threadpool",
+              "supported": 1
+            },
+            {
+              "claim": "The function is then awaited",
+              "supported": 1
+            },
+            {
+              "claim": "It is not called directly",
+              "supported": 1
+            },
+            {
+              "claim": "Therefore it does not block the server",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "FastAPI runs a path operation function declared with a normal def in an external thread‑pool and then awaits the result, executing it in a separate thread rather than blocking the main event loop.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "19": {
+        "answer": "In the Dockerfile the `requirements.txt` is copied and installed **before** the application code so that Docker can cache that layer.  \nDependencies rarely change, while the application code does. By installing the dependencies first, the resulting image layer can be reused for subsequent builds, saving the time spent downloading and installing packages. The application code is copied later, ensuring that only changes to the code invalidate the cache for that layer.",
+        "retrieval_latency": 0.034795541083440185,
+        "generation_latency": 0.32105162483640015,
+        "latency": 0.35584716591984034,
+        "prompt_tokens": 1433,
+        "completion_tokens": 100,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "Copying requirements.txt before the application code enables use of the Docker build cache",
+              "supported": 1
+            },
+            {
+              "claim": "Requirements rarely change compared to application code",
+              "supported": 1
+            },
+            {
+              "claim": "The dependency installation layer is reused across builds when requirements are unchanged",
+              "supported": 1
+            },
+            {
+              "claim": "Application code changes frequently, so it is copied later in the Dockerfile",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "Docker can cache the layer that copies and installs requirements.txt because it is placed before the application code in the Dockerfile",
+              "supported": 1
+            },
+            {
+              "claim": "Dependencies rarely change while the application code changes frequently",
+              "supported": 1
+            },
+            {
+              "claim": "Installing dependencies first allows the image layer to be reused in subsequent builds, saving time spent downloading and installing packages",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "20": {
+        "answer": "When deploying FastAPI containers on Kubernetes, each container should run **one Uvicorn process**. The cluster’s load balancer and replication mechanisms handle scaling across multiple containers, so you don’t need multiple workers inside a single container.",
+        "retrieval_latency": 0.037832540925592184,
+        "generation_latency": 0.5369832080323249,
+        "latency": 0.5748157489579171,
+        "prompt_tokens": 1179,
+        "completion_tokens": 67,
+        "context_precision": 0.6388888888888888,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "Each container should run a single Uvicorn process",
+              "supported": 1
+            },
+            {
+              "claim": "Replication is handled at the cluster level with multiple containers, so the --workers option should not be used",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "When deploying FastAPI containers on Kubernetes, each container should run a single Uvicorn process.",
+              "supported": 1
+            },
+            {
+              "claim": "The cluster’s load balancer and replication mechanisms handle scaling across multiple containers, so multiple workers inside a single container are unnecessary.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      }
+    },
+    "B": {
+      "1": {
+        "answer": "Because FastAPI evaluates path operations in the order they are declared. If `/users/{user_id}` is defined first, it will match the literal path `/users/me` as a parameter value (`user_id=\"me\"`). Declaring `/users/me` first ensures that the specific route is matched before the generic parameterized route.",
+        "retrieval_latency": 0.5872009170707315,
+        "generation_latency": 0.39711908297613263,
+        "latency": 0.9843200000468642,
+        "prompt_tokens": 1212,
+        "completion_tokens": 81,
+        "context_precision": 0.75,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "Path operations are evaluated in order.",
+              "supported": 1
+            },
+            {
+              "claim": "If /users/{user_id} came first, it would also match /users/me and treat 'me' as the value of user_id.",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "FastAPI evaluates path operations in the order they are declared",
+              "supported": 1
+            },
+            {
+              "claim": "If `/users/{user_id}` is defined before `/users/me`, the `/users/{user_id}` route will match `/users/me` with `user_id=\"me\"`",
+              "supported": 1
+            },
+            {
+              "claim": "Declaring `/users/me` before `/users/{user_id}` ensures the specific route is matched before the generic parameterized route",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "2": {
+        "answer": "Use Starlette’s `:path` converter in the route definition:\n\n```python\n@app.get(\"/files/{file_path:path}\")\nasync def read_file(file_path: str):\n    return {\"file_path\": file_path}\n```\n\nThe `:path` suffix tells FastAPI to capture the entire remainder of the URL (including any `/` characters) as the `file_path` parameter.",
+        "retrieval_latency": 0.5881812078878284,
+        "generation_latency": 0.5397384997922927,
+        "latency": 1.127919707680121,
+        "prompt_tokens": 930,
+        "completion_tokens": 98,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "You can declare a path parameter with the :path convertor",
+              "supported": 1
+            },
+            {
+              "claim": "Example syntax is /files/{file_path:path}",
+              "supported": 1
+            },
+            {
+              "claim": "This makes the parameter match any path",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "Use Starlette’s `:path` converter in the route definition",
+              "supported": 1
+            },
+            {
+              "claim": "Provide code snippet `@app.get(\"/files/{file_path:path}\") async def read_file(file_path: str): return {\"file_path\": file_path}`",
+              "supported": 1
+            },
+            {
+              "claim": "The `:path` suffix tells FastAPI to capture the entire remainder of the URL (including any `/` characters) as the `file_path` parameter",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "3": {
+        "answer": "Values that are interpreted as **False** for a `bool` query parameter are:\n\n- `0`\n- `false`\n- `off`\n- `no`\n\nAny case variation of these strings (e.g., `False`, `FALSE`, `Off`, `NO`, etc.) is also converted to `False`.",
+        "retrieval_latency": 0.594870625063777,
+        "generation_latency": 0.45609741704538465,
+        "latency": 1.0509680421091616,
+        "prompt_tokens": 1177,
+        "completion_tokens": 92,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "The string values \"0\", \"false\", \"off\", and \"no\" (including case variations) are converted to False for a bool query parameter.",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "The string \"0\" is converted to False for a bool query parameter",
+              "supported": 1
+            },
+            {
+              "claim": "The string \"false\" is converted to False for a bool query parameter",
+              "supported": 1
+            },
+            {
+              "claim": "The string \"off\" is converted to False for a bool query parameter",
+              "supported": 1
+            },
+            {
+              "claim": "The string \"no\" is converted to False for a bool query parameter",
+              "supported": 1
+            },
+            {
+              "claim": "Any case variation of these strings (e.g., \"False\", \"FALSE\", \"Off\", \"NO\") is also converted to False",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "4": {
+        "answer": "You pass `deprecated=True` to `Query`.",
+        "retrieval_latency": 0.6081557089928538,
+        "generation_latency": 0.5043775418307632,
+        "latency": 1.112533250823617,
+        "prompt_tokens": 1082,
+        "completion_tokens": 26,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "Pass deprecated=True to Query",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "The parameter to indicate deprecation is deprecated=True",
+              "supported": 1
+            },
+            {
+              "claim": "You pass deprecated=True to Query",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "5": {
+        "answer": "FastAPI uses the `response_model` parameter. If both a return type annotation and a `response_model` are declared, the `response_model` takes priority and is used for validation, documentation, and output filtering.",
+        "retrieval_latency": 0.6208301668521017,
+        "generation_latency": 0.573058667127043,
+        "latency": 1.1938888339791447,
+        "prompt_tokens": 1296,
+        "completion_tokens": 64,
+        "context_precision": 0.8333333333333333,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "response_model takes priority over the return type annotation",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "FastAPI uses the response_model parameter.",
+              "supported": 1
+            },
+            {
+              "claim": "If both a return type annotation and a response_model are declared, the response_model takes priority.",
+              "supported": 1
+            },
+            {
+              "claim": "The response_model is used for validation, documentation, and output filtering.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "6": {
+        "answer": "You should **raise** an `HTTPException`.  \nIf you raise it inside a utility function that is called from a path‑operation function, the exception propagates out of the utility, aborts the remaining code in the path‑operation, and immediately sends the HTTP error response to the client.",
+        "retrieval_latency": 0.6156681668944657,
+        "generation_latency": 0.45894275000318885,
+        "latency": 1.0746109168976545,
+        "prompt_tokens": 1203,
+        "completion_tokens": 86,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "You raise it, not return it.",
+              "supported": 1
+            },
+            {
+              "claim": "Raising it inside a utility function stops the rest of the path operation code from running and the HTTP error is sent to the client.",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "You should raise an HTTPException rather than return it",
+              "supported": 1
+            },
+            {
+              "claim": "If you raise an HTTPException inside a utility function called by a path operation, the exception propagates out, aborts the remaining code in the path operation, and immediately sends the HTTP error response to the client",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "7": {
+        "answer": "You override the **`RequestValidationError`** exception.",
+        "retrieval_latency": 0.5305930420290679,
+        "generation_latency": 0.33621295797638595,
+        "latency": 0.8668060000054538,
+        "prompt_tokens": 1041,
+        "completion_tokens": 27,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "reference_claims": [
+            {
+              "claim": "The exception to override is RequestValidationError",
+              "supported": 1
+            },
+            {
+              "claim": "You override it using @app.exception_handler(RequestValidationError)",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "You override the RequestValidationError exception.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "8": {
+        "answer": "By setting the dependency’s `scope` to `\"function\"` when you declare it with `Depends`.  \nWith `scope=\"function\"` FastAPI starts the dependency before the path‑operation function, runs the code after the `yield` **after the path‑operation function returns but before the response is sent**. This causes the exit code (the `finally` block or code after `yield`) to execute before the client receives the response.",
+        "retrieval_latency": 0.5951608750037849,
+        "generation_latency": 0.34718416607938707,
+        "latency": 0.942345041083172,
+        "prompt_tokens": 1120,
+        "completion_tokens": 107,
+        "context_precision": 0.8666666666666667,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "reference_claims": [
+            {
+              "claim": "Using Depends with scope=\"function\" closes the dependency after the path operation function returns",
+              "supported": 1
+            },
+            {
+              "claim": "Using Depends with scope=\"function\" closes the dependency before the response is sent to the client",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "Setting the dependency’s scope to \"function\" when you declare it with Depends causes FastAPI to close the dependency before the response is sent",
+              "supported": 1
+            },
+            {
+              "claim": "With scope=\"function\" FastAPI starts the dependency before the path‑operation function, runs the code after the yield after the path‑operation function returns but before the response is sent",
+              "supported": 1
+            },
+            {
+              "claim": "This causes the exit code (the finally block or code after yield) to execute before the client receives the response",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "9": {
+        "answer": "After catching an exception inside a dependency that uses `yield`, you should **re‑raise the original exception** (e.g., with a plain `raise`). This ensures FastAPI can detect the error and handle it appropriately.",
+        "retrieval_latency": 0.5691602909937501,
+        "generation_latency": 0.28220649994909763,
+        "latency": 0.8513667909428477,
+        "prompt_tokens": 1260,
+        "completion_tokens": 65,
+        "context_precision": 1.0,
+        "context_recall": 0.5,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "You should re‑raise the original exception using raise",
+              "supported": 1
+            },
+            {
+              "claim": "If you do not re‑raise, the client receives a 500 error and the server has no log of the error",
+              "supported": 0
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "After catching an exception inside a dependency that uses yield, you should re‑raise the original exception (e.g., with a plain raise) so FastAPI can detect and handle the error.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "10": {
+        "answer": "No. A JWT token is **not encrypted** – its payload is just Base64‑URL encoded JSON, so anyone can read it.  \nThe server trusts the token because it is **signed**. When the server issues a token it signs the header and payload with a secret key (or a private key for asymmetric algorithms). The recipient can verify the signature with the corresponding secret/public key; if the token was altered, the signature will not match and the token will be rejected.",
+        "retrieval_latency": 0.6148056669626385,
+        "generation_latency": 0.4760727919638157,
+        "latency": 1.0908784589264542,
+        "prompt_tokens": 1076,
+        "completion_tokens": 115,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 0.75,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "JWT token is not encrypted",
+              "supported": 1
+            },
+            {
+              "claim": "Anyone can read its contents",
+              "supported": 1
+            },
+            {
+              "claim": "JWT token is signed",
+              "supported": 1
+            },
+            {
+              "claim": "The server can verify that it issued the token",
+              "supported": 1
+            },
+            {
+              "claim": "The server can detect modifications",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "A JWT token is not encrypted – its payload is just Base64‑URL encoded JSON, so anyone can read it.",
+              "supported": 1
+            },
+            {
+              "claim": "The server trusts the token because it is signed.",
+              "supported": 1
+            },
+            {
+              "claim": "The server signs the header and payload with a secret key (or a private key for asymmetric algorithms).",
+              "supported": 0
+            },
+            {
+              "claim": "The recipient can verify the signature with the corresponding secret/public key; if the token was altered, the signature will not match and the token will be rejected.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "11": {
+        "answer": "The tutorial recommends using the **`pwdlib`** library with the **Argon2** hashing algorithm.",
+        "retrieval_latency": 0.6345054579433054,
+        "generation_latency": 0.3256166251376271,
+        "latency": 0.9601220830809325,
+        "prompt_tokens": 1273,
+        "completion_tokens": 42,
+        "context_precision": 0.8875,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "reference_claims": [
+            {
+              "claim": "The tutorial recommends the pwdlib library",
+              "supported": 1
+            },
+            {
+              "claim": "The tutorial recommends the Argon2 algorithm",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "The tutorial recommends using the pwdlib library with the Argon2 hashing algorithm.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "12": {
+        "answer": "The outermost middleware (the last one added) runs first on an incoming request.",
+        "retrieval_latency": 0.4985281659755856,
+        "generation_latency": 0.5037737919483334,
+        "latency": 1.002301957923919,
+        "prompt_tokens": 823,
+        "completion_tokens": 35,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "The last added middleware is the outermost one",
+              "supported": 1
+            },
+            {
+              "claim": "The outermost runs first on the request path",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "The outermost middleware (the last one added) runs first on an incoming request.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "13": {
+        "answer": "No. When `allow_credentials` is set to `True`, `allow_origins`, `allow_methods`, and `allow_headers` cannot be set to `['*']`; they must be explicitly specified.",
+        "retrieval_latency": 0.5848176670260727,
+        "generation_latency": 0.24058741610497236,
+        "latency": 0.8254050831310451,
+        "prompt_tokens": 1016,
+        "completion_tokens": 68,
+        "context_precision": 0.9166666666666666,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "When allow_credentials is True, allow_origins, allow_methods and allow_headers cannot be ['*']; they must be specified explicitly.",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "When allow_credentials is set to True, allow_origins cannot be set to ['*']",
+              "supported": 1
+            },
+            {
+              "claim": "When allow_credentials is set to True, allow_methods cannot be set to ['*']",
+              "supported": 1
+            },
+            {
+              "claim": "When allow_credentials is set to True, allow_headers cannot be set to ['*']",
+              "supported": 1
+            },
+            {
+              "claim": "When allow_credentials is True, allow_origins, allow_methods, and allow_headers must be explicitly specified",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "14": {
+        "answer": "Browsers cache CORS responses for **600 seconds** by default when using `CORSMiddleware`.  \nThis duration is controlled by the `max_age` parameter.",
+        "retrieval_latency": 0.5950464170891792,
+        "generation_latency": 0.218447582796216,
+        "latency": 0.8134939998853952,
+        "prompt_tokens": 1014,
+        "completion_tokens": 60,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "600 seconds by default",
+              "supported": 1
+            },
+            {
+              "claim": "controlled by max_age",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "Browsers cache CORS responses for 600 seconds by default when using CORSMiddleware.",
+              "supported": 1
+            },
+            {
+              "claim": "This duration is controlled by the max_age parameter.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "15": {
+        "answer": "`check_same_thread=False` is set so that the same SQLite database file can be accessed from multiple threads.  \nFastAPI may handle a single request using more than one thread (for example, when dependencies run concurrently). SQLite, by default, allows a connection to be used only in the thread that created it. Setting `check_same_thread` to `False` disables this restriction, letting FastAPI share the same database connection across threads while still using a single SQLModel session per request.",
+        "retrieval_latency": 0.7144168328959495,
+        "generation_latency": 0.477959374897182,
+        "latency": 1.1923762077931315,
+        "prompt_tokens": 1076,
+        "completion_tokens": 115,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 0.75,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "Using check_same_thread=False lets FastAPI use the same SQLite database in different threads",
+              "supported": 1
+            },
+            {
+              "claim": "A single request can use more than one thread (for example in dependencies)",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "check_same_thread=False is set so that the same SQLite database file can be accessed from multiple threads.",
+              "supported": 1
+            },
+            {
+              "claim": "FastAPI may handle a single request using more than one thread (for example, when dependencies run concurrently).",
+              "supported": 1
+            },
+            {
+              "claim": "SQLite, by default, allows a connection to be used only in the thread that created it.",
+              "supported": 0
+            },
+            {
+              "claim": "Setting check_same_thread to False disables this restriction, letting FastAPI share the same database connection across threads while still using a single SQLModel session per request.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "16": {
+        "answer": "Use Celery (or a similar external task queue) when:\n\n* The background work is **heavy or long‑running** and you don’t need it to run in the same process as the FastAPI app.\n* You need to **scale out** the workers across multiple processes or servers.\n* The task requires **shared state** that can’t be accessed from the FastAPI process, or you need a dedicated message/job queue (e.g., RabbitMQ, Redis).\n\nIf the task is small, quick, and can share memory or objects with the FastAPI app, `BackgroundTasks` is sufficient.",
+        "retrieval_latency": 0.4818363750819117,
+        "generation_latency": 0.407400457886979,
+        "latency": 0.8892368329688907,
+        "prompt_tokens": 913,
+        "completion_tokens": 137,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "Heavy background computation that does not need to run in the same process should use a tool like Celery",
+              "supported": 1
+            },
+            {
+              "claim": "BackgroundTasks is appropriate for small tasks that need access to the same FastAPI app's objects",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "Use Celery when the background work is heavy or long‑running and you don’t need it to run in the same process as the FastAPI app.",
+              "supported": 1
+            },
+            {
+              "claim": "Use Celery when you need to scale out workers across multiple processes or servers.",
+              "supported": 1
+            },
+            {
+              "claim": "Use Celery when the task requires shared state that can’t be accessed from the FastAPI process, or you need a dedicated message/job queue like RabbitMQ or Redis.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "17": {
+        "answer": "No. Test functions that use `TestClient` should be plain `def` functions, not `async def`. The `TestClient` calls are synchronous, so you can write the tests with normal `def` and ordinary `assert` statements.",
+        "retrieval_latency": 0.8130728749092668,
+        "generation_latency": 0.277226832928136,
+        "latency": 1.0902997078374028,
+        "prompt_tokens": 1109,
+        "completion_tokens": 68,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "Test functions that use TestClient should be declared as normal def functions, not async def",
+              "supported": 1
+            },
+            {
+              "claim": "Calls to the TestClient do not use await",
+              "supported": 1
+            },
+            {
+              "claim": "pytest can be used directly with TestClient without complications",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "Test functions that use TestClient should be plain def functions, not async def.",
+              "supported": 1
+            },
+            {
+              "claim": "The TestClient calls are synchronous, so you can write the tests with normal def and ordinary assert statements.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "18": {
+        "answer": "When a path‑operation function is declared with a normal `def` instead of `async def`, FastAPI runs it in an external thread‑pool and then awaits the result. This is done so that the function does not block the event loop.",
+        "retrieval_latency": 0.6007475829683244,
+        "generation_latency": 0.5485666249878705,
+        "latency": 1.1493142079561949,
+        "prompt_tokens": 1168,
+        "completion_tokens": 74,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "reference_claims": [
+            {
+              "claim": "When a path operation function is declared with a normal def instead of async def, it is run in an external threadpool.",
+              "supported": 1
+            },
+            {
+              "claim": "The execution of that function is then awaited.",
+              "supported": 1
+            },
+            {
+              "claim": "Therefore it does not block the server.",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "FastAPI runs a path‑operation function declared with a normal def in an external thread‑pool and then awaits the result so it does not block the event loop.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "19": {
+        "answer": "In the Dockerfile the `requirements.txt` is copied and the dependencies are installed **before** the application code is copied so that Docker can cache those steps.  \nBecause the requirements file changes infrequently, Docker can reuse the cached layer that contains the installed packages when the application code changes. This avoids reinstalling all dependencies on every build, saving time and speeding up the build process.",
+        "retrieval_latency": 0.5567862088792026,
+        "generation_latency": 0.5932829168159515,
+        "latency": 1.150069125695154,
+        "prompt_tokens": 1382,
+        "completion_tokens": 92,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "reference_claims": [
+            {
+              "claim": "The ordering is used to take advantage of Docker's build cache",
+              "supported": 1
+            },
+            {
+              "claim": "Requirements files rarely change",
+              "supported": 1
+            },
+            {
+              "claim": "Thus the layer that installs dependencies can be cached and reused",
+              "supported": 1
+            },
+            {
+              "claim": "Code that changes frequently is copied in a later step",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "The requirements.txt is copied and the dependencies are installed before the application code so that Docker can cache those steps.",
+              "supported": 1
+            },
+            {
+              "claim": "Because the requirements file changes infrequently, Docker can reuse the cached layer that contains the installed packages when the application code changes.",
+              "supported": 1
+            },
+            {
+              "claim": "This avoids reinstalling all dependencies on every build, saving time and speeding up the build process.",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      },
+      "20": {
+        "answer": "When deploying FastAPI containers on Kubernetes, each container should run **one Uvicorn process**. The cluster’s replication and load‑balancing mechanisms handle scaling across multiple containers, so you don’t need multiple workers inside a single container.",
+        "retrieval_latency": 0.5212922079954296,
+        "generation_latency": 0.6106896670535207,
+        "latency": 1.1319818750489503,
+        "prompt_tokens": 1134,
+        "completion_tokens": 68,
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "faithfulness": 1.0,
+        "answer_relevance": 1.0,
+        "verdicts": {
+          "chunk_relevant": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "reference_claims": [
+            {
+              "claim": "Each container should run a single Uvicorn process",
+              "supported": 1
+            },
+            {
+              "claim": "Replication is handled at the cluster level with multiple containers",
+              "supported": 1
+            },
+            {
+              "claim": "Do not use the --workers option",
+              "supported": 1
+            }
+          ],
+          "answer_claims": [
+            {
+              "claim": "Each FastAPI container on Kubernetes should run a single Uvicorn process",
+              "supported": 1
+            },
+            {
+              "claim": "The cluster’s replication and load‑balancing mechanisms handle scaling across multiple containers",
+              "supported": 1
+            },
+            {
+              "claim": "Multiple Uvicorn workers inside a single container are not needed when using Kubernetes",
+              "supported": 1
+            }
+          ],
+          "relevance": 4
+        }
+      }
+    }
+  }
+}
