@@ -12,6 +12,15 @@ docker info >/dev/null 2>&1 || { echo "${red}Docker не запущен. Отк�
 grep -qE '^GROQ_API_KEY=.+' .env ||
   echo "${yellow}GROQ_API_KEY не задан в .env: будет работать только поиск.${reset}"
 
+# Если обе модели уже скачаны на компьютере, подключаем этот кэш и не качаем заново.
+host_cache="$HOME/.cache/huggingface"
+if [ -z "${HF_CACHE:-}" ] &&
+  [ -d "$host_cache/hub/models--BAAI--bge-m3" ] &&
+  [ -d "$host_cache/hub/models--BAAI--bge-reranker-base" ]; then
+  export HF_CACHE="$host_cache"
+  echo "  Использую уже скачанные модели из $HF_CACHE"
+fi
+
 step "Сборка и запуск контейнеров"
 docker compose up --build --detach
 
