@@ -1,0 +1,186 @@
+[
+  {
+    "id": 1,
+    "question": "Why must the path operation for /users/me be declared before the one for /users/{user_id}?",
+    "ground_truth": "Path operations are evaluated in order. If /users/{user_id} came first, it would also match /users/me and treat 'me' as the value of user_id.",
+    "source": "tutorial__path-params.md",
+    "evidence": [
+      "Otherwise, the path for `/users/{user_id}` would match also for `/users/me`"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "How can a path parameter be made to capture a whole file path that contains slashes?",
+    "ground_truth": "Declare it with the :path convertor, for example /files/{file_path:path}, so the parameter matches any path.",
+    "source": "tutorial__path-params.md",
+    "evidence": [
+      "tells it that the parameter should match any *path*"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Which string values in a query string are converted to False for a bool query parameter?",
+    "ground_truth": "0, false, off and no, including case variations.",
+    "source": "tutorial__query-params.md",
+    "evidence": [
+      "Values such as `0`, `false`, `off`, and `no`"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "What parameter do you pass to Query to show that a query parameter is deprecated in the docs?",
+    "ground_truth": "Pass deprecated=True to Query.",
+    "source": "tutorial__query-params-str-validations.md",
+    "evidence": [
+      "pass the parameter `deprecated=True` to `Query`"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "If a path operation declares both a return type annotation and response_model, which one does FastAPI use?",
+    "ground_truth": "response_model takes priority over the return type annotation.",
+    "source": "tutorial__response-model.md",
+    "evidence": [
+      "the `response_model` will take priority"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Should you return or raise an HTTPException, and what happens if you do it inside a utility function called by the path operation?",
+    "ground_truth": "You raise it, not return it. Raising it inside a utility function stops the rest of the path operation code from running and the HTTP error is sent to the client.",
+    "source": "tutorial__handling-errors.md",
+    "evidence": [
+      "you don't `return` it, you `raise` it",
+      "it won't run the rest of the code"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Which exception do you override to customize how FastAPI handles invalid request data?",
+    "ground_truth": "RequestValidationError, using @app.exception_handler(RequestValidationError).",
+    "source": "tutorial__handling-errors.md",
+    "evidence": [
+      "import the `RequestValidationError` and use it with `@app.exception_handler(RequestValidationError)`"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "How can a dependency with yield run its exit code before the response is sent to the client?",
+    "ground_truth": "Use Depends(scope=\"function\"): the dependency is closed after the path operation function returns but before the response is sent.",
+    "source": "tutorial__dependencies__dependencies-with-yield.md",
+    "evidence": [
+      "you can use `Depends(scope=\"function\")`"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "What should you do after catching an exception inside a dependency that uses yield, if you do not raise another HTTPException?",
+    "ground_truth": "Re-raise the original exception (using raise); otherwise the client gets a 500 error and the server has no log of what happened.",
+    "source": "tutorial__dependencies__dependencies-with-yield.md",
+    "evidence": [
+      "you should re-raise the original exception"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Is the content of a JWT token encrypted? How can the server trust it?",
+    "ground_truth": "It is not encrypted, so anyone can read its contents, but it is signed, so the server can verify that it issued the token and detect modifications.",
+    "source": "tutorial__security__oauth2-jwt.md",
+    "evidence": [
+      "It is not encrypted, so, anyone could recover the information",
+      "But it's signed."
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Which password hashing library and algorithm does the FastAPI JWT tutorial recommend?",
+    "ground_truth": "The pwdlib library with the Argon2 algorithm.",
+    "source": "tutorial__security__oauth2-jwt.md",
+    "evidence": [
+      "pwdlib is a great Python package to handle password hashes",
+      "The recommended algorithm is \"Argon2\""
+    ]
+  },
+  {
+    "id": 12,
+    "question": "If several middlewares are added to an app, which one runs first on an incoming request?",
+    "ground_truth": "The last added middleware is the outermost one, and the outermost runs first on the request path.",
+    "source": "tutorial__middleware.md",
+    "evidence": [
+      "The last middleware added is the *outermost*",
+      "On the request path, the *outermost* middleware runs first"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Can allow_origins be set to ['*'] when CORS credentials are allowed?",
+    "ground_truth": "No. When allow_credentials is True, allow_origins, allow_methods and allow_headers cannot be ['*']; they must be specified explicitly.",
+    "source": "tutorial__cors.md",
+    "evidence": [
+      "can be set to `['*']` if `allow_credentials` is set to `True`"
+    ]
+  },
+  {
+    "id": 14,
+    "question": "How long do browsers cache CORS responses by default with CORSMiddleware, and which setting controls this?",
+    "ground_truth": "600 seconds by default, controlled by max_age.",
+    "source": "tutorial__cors.md",
+    "evidence": [
+      "Sets a maximum time in seconds for browsers to cache CORS responses. Defaults to `600`"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Why is check_same_thread set to False when using SQLite with FastAPI?",
+    "ground_truth": "It lets FastAPI use the same SQLite database in different threads, because a single request can use more than one thread (for example in dependencies).",
+    "source": "tutorial__sql-databases.md",
+    "evidence": [
+      "allows FastAPI to use the same SQLite database in different threads"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "When should you use a tool like Celery instead of BackgroundTasks?",
+    "ground_truth": "For heavy background computation that does not need to run in the same process; such tools can run tasks in multiple processes and servers. BackgroundTasks fits small tasks that need access to the same app's objects.",
+    "source": "tutorial__background-tasks.md",
+    "evidence": [
+      "If you need to perform heavy background computation"
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Should test functions that use TestClient be declared with async def?",
+    "ground_truth": "No. They are normal def functions and calls to the client do not use await, so pytest can be used directly.",
+    "source": "tutorial__testing.md",
+    "evidence": [
+      "Notice that the testing functions are normal `def`, not `async def`"
+    ]
+  },
+  {
+    "id": 18,
+    "question": "What happens when a path operation function is declared with a normal def instead of async def?",
+    "ground_truth": "It is run in an external threadpool that is then awaited, instead of being called directly, so it does not block the server.",
+    "source": "async.md",
+    "evidence": [
+      "it is run in an external threadpool that is then awaited"
+    ]
+  },
+  {
+    "id": 19,
+    "question": "In a Dockerfile for FastAPI, why is requirements.txt copied and installed before copying the application code?",
+    "ground_truth": "To use the Docker build cache: requirements rarely change, so the dependency installation layer is reused, while the code that changes often is copied later.",
+    "source": "deployment__docker.md",
+    "evidence": [
+      "Docker will detect it and use the **cache** for this step"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "When deploying FastAPI containers on Kubernetes, how many Uvicorn processes should each container run?",
+    "ground_truth": "A single Uvicorn process per container, because replication is handled at the cluster level with multiple containers; do not use the --workers option.",
+    "source": "deployment__docker.md",
+    "evidence": [
+      "**a single (Uvicorn) process per container**"
+    ]
+  }
+]
