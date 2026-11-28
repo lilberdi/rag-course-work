@@ -2,9 +2,9 @@
 from functools import lru_cache
 
 import torch
-from sentence_transformers import SentenceTransformer
+from sentence_transformers import CrossEncoder, SentenceTransformer
 
-from src.config import EMBEDDING_MODEL
+from src.config import EMBEDDING_MODEL, RERANKER_MODEL
 
 
 def device() -> str:
@@ -23,4 +23,20 @@ def embed(texts: list[str]) -> list[list[float]]:
     # normalize_embeddings: косинусная близость = скалярное произведение
     return embedder().encode(
         texts, batch_size=16, normalize_embeddings=True, show_progress_bar=False
+    ).tolist()
+
+
+@lru_cache(maxsize=1)
+def reranker() -> CrossEncoder:
+    """Cross-encoder: пара (запрос, фрагмент) проходит через трансформер вместе.
+
+    Точнее bi-encoder, но дороже, поэтому применяется только к кандидатам.
+    Пара длиннее 512 токенов обрезается.
+    """
+    return CrossEncoder(RERANKER_MODEL, max_length=512, device=device())
+
+
+def rerank_scores(query: str, texts: list[str]) -> list[float]:
+    return reranker().predict(
+        [(query, text) for text in texts], batch_size=16, show_progress_bar=False
     ).tolist()
